@@ -31,9 +31,9 @@ The complete normative specification. Read it or take the canonical file.
 
 Zero-dependency, real signatures, hash-chained log; catches forged tiers and rewritten history live. Download.
 
-### REFERENCE IMPLEMENTATION PUBLIC · SIXTEEN SIGNED RELEASES
+### REFERENCE IMPLEMENTATION PUBLIC · SEVENTEEN SIGNED RELEASES
 
-The full stack — issuance, transparency log, witness quorum, revocation, verifier SDK — is public with sixteen signed, board-proven releases — the current one is v0.10.1. A stranger's cold clone passes every gate: the repository.
+The full stack — issuance, transparency log, witness quorum, revocation, verifier SDK — is public with seventeen signed, board-proven releases — the current one is v0.10.2. A stranger's cold clone passes every gate: the repository.
 
 ### GENESIS ROOT MINTED · OPERATOR-RUN
 
@@ -100,7 +100,7 @@ Transparency
 
 Statutes, minutes, budgets, audits, fee schedules, and ceremonies. The root records facts — never money, personal data, reputation, or judgment.
 
-AINRA is a proposal for that neutral root — one open standard anyone can run, own, or fork. You are not asked to trust its founders; everything is public.
+AINRA is a proposal for that neutral root — one open standard anyone can run, own, or fork. Its founders are Mihail Georgiev and Eric, its co-founder. You are not asked to trust them: everything is public.
 
 /03
 
@@ -132,9 +132,9 @@ Honesty rule: these three rows are real-world events, not code. Nothing on this 
 
 /04
 
-## Economics: position, not profit.
+## Economics: who pays, who earns.
 
-Revenue is capped per-lineage-year fees at cents scale, flat accreditation, and grants. Verification is free forever — the design goal is a root cheap enough that removing it costs more than keeping it. At scale, the charter's falling cap reduces the fee toward archival cost.
+Companies buy passports for their agents from registrars. Registrars are independent companies: they set their own prices and keep what they earn. The root is paid by the registrars — a flat accreditation fee, the same for every registrar, and at most 10 cents per agent per year — and by grants at the start. Checking is free forever. Non-profit means the root's income runs the network instead of paying owners; it does not mean nobody earns. The fee can stay the same or fall, never rise: the goal is a root cheap enough that removing it costs more than keeping it, and at scale the fee falls toward the cost of keeping the records. Nothing is charged yet; the first fee schedule is signed on the day the real root is founded.
 
 /05
 
