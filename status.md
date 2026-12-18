@@ -27,7 +27,7 @@ UPDATED 2026-11-25 · THE NUMBERS BELOW THE REGISTER COME FROM THE PUBLISHED REC
 
 The complete normative specification. Read it or take the canonical file.
 
-### REFERENCE CLI v0.3.5 — WORKING ✓
+### REFERENCE CLI v0.4.0 — WORKING ✓
 
 Zero-dependency, real signatures, hash-chained log; catches forged tiers and rewritten history live. Download.
 
