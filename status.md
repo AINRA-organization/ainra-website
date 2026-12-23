@@ -21,7 +21,7 @@ NOTHING ON THIS SITE IS SIMULATED WITHOUT SAYING SO · NUMBERS ARE MEASURED OR T
 
 This page states exactly what exists — nothing more. It changes only when reality does. If anything here ever disagrees with reality, that is a bug: tell us.
 
-UPDATED 2026-11-25 · THE NUMBERS BELOW THE REGISTER COME FROM THE PUBLISHED RECORD 2026-11-23 · AGE ·
+UPDATED 2026-11-25 · THE NUMBERS BELOW THE REGISTER COME FROM THE PUBLISHED RECORD 2026-12-23 · AGE ·
 
 ### STANDARD v5.1 — PUBLIC ✓
 
@@ -31,9 +31,9 @@ The complete normative specification. Read it or take the canonical file.
 
 Zero-dependency, real signatures, hash-chained log; catches forged tiers and rewritten history live. Download.
 
-### REFERENCE IMPLEMENTATION PUBLIC · SEVENTEEN SIGNED RELEASES
+### REFERENCE IMPLEMENTATION PUBLIC · EIGHTEEN SIGNED RELEASES
 
-The full stack — issuance, transparency log, witness quorum, revocation, verifier SDK — is public with seventeen signed, board-proven releases — the current one is v0.10.2. A stranger's cold clone passes every gate: the repository.
+The full stack — issuance, transparency log, witness quorum, revocation, verifier SDK — is public with eighteen signed, board-proven releases — the current one is v0.11.0. A stranger's cold clone passes every gate: the repository.
 
 ### GENESIS ROOT MINTED · OPERATOR-RUN
 
