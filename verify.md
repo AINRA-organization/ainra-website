@@ -17,20 +17,20 @@ We never find out that you checked. If you want a passport for an agent of your 
 
 - 4. You decideIt’s your policy. You choose the lowest level you accept, what kinds of authority you allow, which permissions you need and what happens when a check can’t finish.
 
-How fresh the status must be. This is a proposal and not in the Standard yet: v5.1 sets a limit only for L3 and L4.
+How fresh the status must be. The Standard sets three limits (Part I, section 9), and the verifier picks one. For L3 and L4 it allows five minutes at most (section 8), and our verifiers don’t check that for you.
 
 ### F1 For payments
-PROPOSED
+WORKS TODAY
 
 The signed status may be no older than 30 seconds. If it’s missing or older, the check refuses.
 
 ### F2 For most services
-PROPOSED
+WORKS TODAY
 
-The status list may be up to five minutes old, with signed updates applied. An older one is refused.
+The status list may be up to five minutes old. An older one is refused. The SDK uses this limit when you set none.
 
 ### F3 Without a network
-PROPOSED
+WORKS TODAY
 
 You check against a saved list that is up to 24 hours old. All the signatures are still checked, and after 24 hours the check refuses.
 
