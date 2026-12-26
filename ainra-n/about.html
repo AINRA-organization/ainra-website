@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="How BRAIN, the program of AINRA Neural, recognises an AI by its neurons, what we measured, what we drew, and where it stops.">
+<link rel="canonical" href="https://ainra.org/ainra-n/about.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="About BRAIN, the program of AINRA Neural">
+<meta property="og:description" content="How BRAIN, the program of AINRA Neural, recognises an AI by its neurons, what we measured, what we drew, and where it stops.">
+<meta property="og:url" content="https://ainra.org/ainra-n/about.html">
+<meta property="og:image" content="https://ainra.org/ainra-n/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="dark">
+<title>About BRAIN, the program of AINRA Neural</title>
+<link rel="icon" type="image/png" sizes="16x16" href="/ainra-n/icons/tab-16.png">
+<link rel="icon" type="image/png" sizes="24x24" href="/ainra-n/icons/tab-24.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/ainra-n/icons/tab-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/ainra-n/icons/tab-48.png">
+<link rel="apple-touch-icon" href="/ainra-n/icons/app-180.png">
+<link rel="manifest" href="/ainra-n/icons/site.webmanifest">
+<link rel="preload" href="/ainra-n/fonts/figtree-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/ainra-n/fonts/layer-serif-latin-opsz.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/ainra-n/fonts/anton-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/ainra-n/css/site.css">
+<link rel="stylesheet" href="/ainra-n/css/film.css" id="film">
+<link rel="stylesheet" href="/ainra-n/css/human.css">
+<script src="/ainra-n/js/type.js"></script>
+<script type="module" src="/ainra-n/js/site.mjs"></script>
+</head>
+<body data-page="about">
+<a class="skip" href="#main">To the text</a>
+
+<header class="bar" id="bar">
+  <a class="brand" href="/ainra-n" aria-label="AINRA-N, AINRA Neural: first page">
+    <svg data-logo="s4" viewBox="4.65 13.36 90.53 73.29" width="42" height="34" aria-hidden="true"><use href="/ainra-n/icons/logo.svg#mark"/></svg>
+    <span>AINRA-N</span>
+  </a>
+  <button class="motion motion-s" type="button" aria-label="Stop motion" hidden><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path class="m-stop" d="M3.6 2.2v7.6M8.4 2.2v7.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path class="m-play" d="M3.4 2.1v7.8L10.2 6z" fill="currentColor"/></svg></button>
+  <button class="menu" id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links"><span><i></i><i></i></span></button>
+  <nav class="links" id="links" aria-label="Pages">
+    <div class="has" id="has">
+      <button type="button" aria-expanded="false" aria-controls="drop">The program <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="drop" id="drop">
+        <a href="/ainra-n#own">Meet<span>Get to know an AI on your own computer.</span></a>
+        <a href="/ainra-n#own">Wake<span>Start one at an address that doesn’t say who it is.</span></a>
+        <a href="/ainra-n#own">Recognise<span>Find out who is behind an address.</span></a>
+      </div>
+    </div>
+    <a href="/ainra-n/about.html" aria-current="page">About</a>
+    <a href="/ainra-n/looks.html">Results</a>
+  </nav>
+  <button class="motion motion-l" type="button" aria-label="Stop motion" hidden><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path class="m-stop" d="M3.6 2.2v7.6M8.4 2.2v7.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path class="m-play" d="M3.4 2.1v7.8L10.2 6z" fill="currentColor"/></svg><span>Stop motion</span></button>
+</header>
+
+<main id="main">
+
+<section class="about-hero" aria-labelledby="h">
+  <h1 class="giant" id="h">BRAIN</h1>
+  <canvas class="chrome" id="mark" aria-hidden="true"></canvas>
+</section>
+
+<div class="column">
+  <p>AINRA-N is short for AINRA Neural. People give AIs keys and certificates to prove who they are. We noticed that an AI already has something of its own. When it reads something, each of its neurons reacts with a certain strength, and that pattern is as personal as a face. BRAIN is our program for reading it.</p>
+  <p>It works the way you get to know a person. You meet the AI once, on your own computer, read it 64 short texts, from a line about a frozen river to a bit of code, and write down how every neuron reacts. Later you find something at an address you don’t know, under whatever name. You read it the same texts and compare.</p>
+  <p>When it really is the same brain, 0 of its 46,080 neurons differ by more than 1%. That also holds after somebody has shuffled all the neurons and we had to find each one again. If the same brain runs on the graphics card of the same computer, about 6 neurons in 100 are slightly off on any one text, and on the next text it’s other ones. Over all 64 texts only 68 still differ.</p>
+</div>
+
+<figure class="proof">
+  <div class="panel wide"><canvas id="proof" role="img" aria-label="Two measured fields of dots. On a machine that rounds roughly, fewer and fewer neurons differ as more texts are taken together. In a compressed copy they stay different."></canvas></div>
+  <figcaption id="proof-says">Measured on all 46,080 neurons. Each row is a layer, with the first one on top. Every column to the right adds one more of the 64 texts. The bigger a dot, the more neurons of that layer still differ by more than 1%.</figcaption>
+</figure>
+
+<div class="column">
+  <h2>Why one text isn’t enough</h2>
+  <p>On a single text, a computer that rounds roughly looks just like a compressed copy. Rounding is like a shaking hand, a little off each time and always in another direction. Compression is like a bent pen, which is off the same way every time. That’s why we take all the texts together. With rough rounding 7,725 neurons still differ at the end, and their change repeats itself with a value of only 0.13. With compression it’s 28,575 neurons and a value of 0.71. We draw the line at 0.35.</p>
+
+  <h2>What if somebody plays a recording?</h2>
+  <p>We tried that. For our 64 texts somebody played back a recording of the real brain, while a compressed copy did the actual answering. The picture looked clean, with 68 neurons off, as when the brain itself runs on the graphics card. The program still said CHANGED. It had also asked a few secret questions, and those answers were rounded differently from the recording, which can’t happen on a single machine. We keep 512 secret questions from every meeting and use up to 32 of them each time we look. After the nine addresses on this page we have 440 left.</p>
+  <p>This doesn’t catch every recording. If the recording and the copy both round roughly, the program mostly can’t tell.</p>
+
+  <h2 id="drawn">What we measured and what we drew</h2>
+  <p><b>The first screen.</b> Every dot is a neuron, larger and brighter the more it fires on one of our texts. On the left is what you remember, on the right what the address shows. A blue dot in the middle is a neuron that still differs by more than 1% when all 64 texts are taken together. The number counts these for the whole brain, and the word is the program’s own answer. We chose where each neuron sits. The right disc mirrors the left one, and in the part they share a neuron lies on top of itself. That covers about three in ten of them. The band of light, the ring of ticks and the snake are drawings too, and the blue starts to show a little before the last texts have been read.</p>
+  <p id="idea"><b>The key and the three addresses.</b> Every AI is shown with all 46,080 neurons. How far right a dot stands is how strongly that neuron fired on our first text when you met the brain. Before you choose, its height is how strongly it fired on the second text, also back then, so all three clouds look the same. After you choose, its height is how strongly it fires on the first text now. The brain you met then falls onto one line, and nothing else does. Blue means the same as above, and the words and numbers come from the program. The key is a drawing, and so is every “valid”. We don’t check a real key on that page, because it would say the same for all of them. We also chose which AI stands at which address, drew the thin line, spread the dots a little within each step of the scale and decided in which order they start to move.</p>
+  <p><b>The world.</b> Every dot is a neuron of the brain behind the address, and every ball is one of its layers. The more a layer fires, the larger its ball. Neurons that fire strongly on the current text stand off from their ball: the strongest fifth as fine dust, the strongest fortieth as wide dots. A blue neuron differs by more than 1%, and the more it differs, the larger it is. The curves are measured too. Two neurons in neighbouring layers are joined when they put our 64 texts in the same order, with a rank correlation of at least 0.6. We checked 960 neurons in each layer. When we shuffled the texts, no pair came that close. Where a ball stands, where a dot sits on it, the straight lines from the middle, the slow turning and the two metal rings at the top of this page are drawings.</p>
+  <p id="sources"><b>The living cells.</b> These are published recordings in the public domain (CC0, doi 10.5281/zenodo.31085). They show four sister cultures of mouse neurons, from the same animals and the same day, each 21 days old and in the busiest minute of its recording. A flash is a spike at that electrode, and a line joins two electrodes that fire together. The score is the program’s own, compared with a print taken three days earlier. We drew the rings, chose how long a flash stays and let all four play at once. If you stop the motion, you see the whole minute as one long exposure, where a brighter and larger electrode was busier.</p>
+  <p>In all we tried the program on recordings of 434 cultures. Half of them it had never seen. Among those it recognised a dish at the first try 97 times in 100 after 2 to 4 days (185 cultures) and 93 times in 100 after two weeks (137 cultures). When we put a sister dish in its place, it refused 763 of 764. A culture spends its whole life on one chip, so part of what we recognise could be the electrodes. And we have only asked secret questions of a simulated dish so far, never of a living one.</p>
+  <p><b>The large name at the bottom of the first page.</b> It’s filled with what one middle layer fired on the 64 texts, one column for each neuron. We kept the greys light so you can read it.</p>
+
+  <h2 id="limits">Where it stops</h2>
+  <p>BRAIN tells you which AI this is. It can’t tell you whether the AI is good, or whether its answer is right.</p>
+  <p>The brain on these pages is real but small. It’s SmolLM2-135M, with 30 layers of 1,536 neurons and 135 million connections. We measured our limits on brains with up to 7 billion connections, and at that size it gets close: rounding reaches 0.31, a gentle compression 0.45, and our line is at 0.35. The famous AIs are believed to be far larger. Somebody has to measure them the same way before anyone relies on these limits there.</p>
+  <p>On a computer that rounds roughly, a gently compressed copy can look the same as the brain you know. The program then says ITSELF and usually adds a sentence about this. Some AIs are teams of experts who take turns; for these, the test that tells rounding from compression doesn’t work. It also needs an AI that shows its neurons. If a service only talks, we have to go by its voice, and that’s a weaker look.</p>
+  <p>Whoever runs the address may notice that we’re looking, show the real brain for that minute and use another one afterwards. The program can’t rule that out.</p>
+  <p>The biggest limit is hidden instructions. Most AIs in service get some before every question. On 23 December 2026 we tested ten of them, 7 to 188 words long, on two small brains. With any of the ten in front, the brain we had met came out as KIN, a close relative. The program recognised 7 to 25% of its neurons and needs 80%. It did notice every time that something was different, and another brain with the same words in front still came out as a STRANGER. Larger brains are harder. At 1.5 billion connections all ten still gave KIN. At 3 billion three of the ten gave STRANGER, with 1 to 4% of the neurons recognised, and we haven’t measured anything larger.</p>
+  <p>We tried to get around this by putting a beginning of our own in front of every text. Up to 1.5 billion connections that separates hidden words from a real change. At 3 billion it failed for four of the ten, and a beginning twice as long failed as well, so we stopped there. At the nine addresses on this page nothing stood in front.</p>
+
+  <h2 id="today">What works today</h2>
+  <table>
+    <tr><th scope="row">Works today</th><td>You can meet a brain and recognise it at an address, as long as it gets nothing but our texts. If it only talks, the program goes by its voice. It can also ask the secret questions, follow a brain as it grows and introduce a brain to a friend’s computer. Living cultures were recognised from published recordings.</td></tr>
+    <tr><th scope="row">With a confidential graphics card</th><td>The same on somebody else’s computer, without having to trust them. We measured this once, with an ordinary program standing in for the chip.</td></tr>
+    <tr><th scope="row">With a living-neuron computer</th><td>Reading a real dish and asking it questions. So far we have recognised real cells from recordings and asked questions of a simulated dish.</td></tr>
+    <tr><th scope="row">Still research</th><td>Recognising a brain behind its host’s hidden instructions, building in a part that can’t be removed without damage, and reading what a brain intends.</td></tr>
+    <tr><th scope="row">Not its job</th><td>Whether an answer is right or a decision is wise.</td></tr>
+  </table>
+
+  <p>The program isn’t public yet. You can look around <a href="/ainra-n/world.html">inside this brain</a>, or see <a href="/ainra-n#own">what it takes with a model of your own</a>.</p>
+  <p class="grey small-print">Type: Figtree, Anton, a subset of Source Serif 4 served under the name Layer Serif, and a subset of IBM Plex Mono served under the name Layer Mono; Inter where the lettering is switched off. All under the SIL Open Font License 1.1; its text and the makers’ names are in fonts/OFL.txt. These pages load nothing from other websites. To keep them small, how strongly a neuron fires reaches your browser rounded to one of 127 steps. The counts were worked out from the full recordings.</p>
+</div>
+
+</main>
+
+<footer class="page-foot">
+  <div class="foot">
+    <div class="about-us">
+      <div class="brand-row">
+        <a class="brand" href="/ainra-n" aria-label="AINRA-N, AINRA Neural: first page">
+          <svg data-logo="s4" viewBox="4.65 13.36 90.53 73.29" width="42" height="34" aria-hidden="true"><use href="/ainra-n/icons/logo.svg#mark"/></svg>
+          <span>AINRA-N</span>
+        </a>
+        <span class="long-name">AINRA Neural</span>
+      </div>
+      <div class="small">
+        <p>AINRA-N is short for AINRA Neural. The program is called BRAIN.</p>
+        <p id="foot-data">We met one small AI, with 30 layers of 1,536 neurons. Later the program looked at nine addresses and said who was there. The pictures of AI neurons come from that.</p>
+        <p>AINRA Neural is research by the people who make <a href="/">AINRA</a>, and it’s separate from AINRA’s passports. Questions? Write to <a href="mailto:info@ainra.org">info@ainra.org</a>.</p>
+      </div>
+    </div>
+    <nav aria-labelledby="f1"><h3 id="f1">Explore</h3><ul><li><a href="/ainra-n/world.html">The world</a></li><li><a href="/ainra-n/looks.html">Results</a></li><li><a href="/ainra-n/about.html">About</a></li></ul></nav>
+    <nav aria-labelledby="f2"><h3 id="f2">The program</h3><ul><li><a href="/ainra-n#own">Meet</a></li><li><a href="/ainra-n#own">Wake</a></li><li><a href="/ainra-n#own">Recognise</a></li></ul></nav>
+    <nav aria-labelledby="f3"><h3 id="f3">Limits</h3><ul><li><a href="/ainra-n/about.html#limits">Where it stops</a></li><li><a href="/ainra-n/about.html#today">What works today</a></li><li><a href="/ainra-n/about.html#drawn">What is drawn</a></li></ul></nav>
+  </div>
+  <p class="foot-name" id="foot-name" aria-hidden="true">AINRA Neural</p>
+</footer>
+
+</body>
+</html>
