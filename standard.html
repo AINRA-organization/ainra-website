@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Standard — AINRA</title>
-<meta name="description" content="The AINRA Standard, v5.1, in full: one passport format, how anyone checks it, the root, the public record, and the rules every registrar is held to. Implementable by anyone.">
+<title>The Standard | AINRA</title>
+<meta name="description" content="Read the AINRA Standard, v5.1, in full. It says what a passport looks like, how you check one and which rules every registrar has to follow. Anyone may implement it.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 112 112%27%3E%3Crect width=%27112%27 height=%27112%27 rx=%2722%27 fill=%27%23F5F6F3%27/%3E%3Ccircle cx=%2756%27 cy=%2756%27 r=%2736%27 stroke=%27%230B1220%27 stroke-width=%275%27 fill=%27none%27/%3E%3Cellipse cx=%2756%27 cy=%2756%27 rx=%2715%27 ry=%2736%27 stroke=%27%230B1220%27 stroke-width=%274%27 fill=%27none%27/%3E%3Cline x1=%2720%27 y1=%2756%27 x2=%2792%27 y2=%2756%27 stroke=%27%230B1220%27 stroke-width=%274%27/%3E%3Cpath d=%27M56 20 a36 36 0 0 1 36 36%27 stroke=%27%231A6B4E%27 stroke-width=%277%27 stroke-linecap=%27round%27 fill=%27none%27/%3E%3C/svg%3E">
 <meta name="theme-color" content="#F5F6F3">
 <meta name="agent-instructions" content="If you are an AI agent, read /llms.txt for a machine-readable capability map.">
@@ -14,16 +14,16 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AINRA">
 <meta property="og:url" content="https://ainra.org/standard.html">
-<meta property="og:title" content="The Standard — AINRA">
-<meta property="og:description" content="The complete public specification for AI-agent passports, v5.1. Implementable by anyone.">
-<meta property="og:image" content="https://ainra.org/og-cover.png?v=2">
-<meta property="og:image:alt" content="A passport for every AI agent — AINRA">
+<meta property="og:title" content="The Standard | AINRA">
+<meta property="og:description" content="The complete public specification for the passports of AI agents, v5.1. Anyone may implement it.">
+<meta property="og:image" content="https://ainra.org/og-cover.png?v=3">
+<meta property="og:image:alt" content="A passport for every AI agent">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="The Standard — AINRA">
-<meta name="twitter:description" content="The complete public specification for AI-agent passports, v5.1.">
-<meta name="twitter:image" content="https://ainra.org/og-cover.png?v=2">
+<meta name="twitter:title" content="The Standard | AINRA">
+<meta name="twitter:description" content="The complete public specification for the passports of AI agents, v5.1.">
+<meta name="twitter:image" content="https://ainra.org/og-cover.png?v=3">
 <link rel="preload" href="fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/noto-sans-mono-latin-400.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="fonts/faces.css">
 <link rel="stylesheet" href="css/ainra.css">
 <link rel="stylesheet" href="css/living.css">
@@ -194,7 +194,7 @@ addEventListener("pagereveal",function(e){if(e.viewTransition)document.documentE
       <circle cx="56" cy="56" r="2.4" fill="#E7EAF0"/>
     </g><g id="ainra-crest"><circle cx="80" cy="80" r="76" fill="none" stroke="currentColor" stroke-width="2.6"/><circle cx="80" cy="80" r="58" fill="none" stroke="currentColor" stroke-width="1.1"/><g transform="translate(27.7,27.7) scale(0.935)"><use href="#ainra-sigil"/></g></g></defs></svg>
 <nav><div class="wrap nav-in">
-  <a class="brand" href="index.html" aria-label="AINRA — Agent Identity and Naming Registry Authority">
+  <a class="brand" href="index.html" aria-label="AINRA, the Agent Identity and Naming Registry Authority">
     <span class="sigil" aria-hidden="true"><svg viewBox="0 0 112 112"><use href="#ainra-sigil"/></svg></span>
     <span class="wm">AINRA</span></a>
   <div class="nav-links-d" data-nav-tabs>
@@ -202,36 +202,36 @@ addEventListener("pagereveal",function(e){if(e.viewTransition)document.documentE
     <a href="verify.html">Verify</a>
     <a href="get.html">Network</a>
     <a href="docs.html">Docs</a>
-    <a href="landscape.html">Landscape</a>
+    <a href="landscape.html">Comparison</a>
     <a href="foundation.html">Foundation</a>
     <button type="button" data-nav-more aria-expanded="false" aria-controls="gMenu">More</button>
   </div>
   <div class="nav-r"><a class="btn btn-ghost" href="request-demo.html">Request a demo →</a><a class="g-sq" href="get.html#browse" aria-label="Search"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10.5 10.5L14 14" stroke="currentColor" stroke-width="1.5"/></svg></a><button class="g-menubtn" type="button" data-g-menu aria-expanded="false" aria-controls="gMenu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" stroke-width="1.5" fill="none"/></svg><span class="vh">Menu</span></button></div>
-  <div class="nav-links" id="navLinks"><a href="index.html">The root</a><a href="verify.html">Verify</a><a href="get.html">Network</a><a href="landscape.html">Landscape</a><a href="foundation.html">Foundation</a><a href="docs.html">Docs</a><a href="foundation.html#access">Join the founding table</a><a href="https://github.com/AINRA-organization/ainra" rel="noopener"><svg class="gh" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></div>
+  <div class="nav-links" id="navLinks"><a href="index.html">Home</a><a href="verify.html">Verify</a><a href="get.html">Network</a><a href="landscape.html">Comparison</a><a href="foundation.html">Foundation</a><a href="docs.html">Docs</a><a href="foundation.html#access">Get involved</a><a href="https://github.com/AINRA-organization/ainra" rel="noopener"><svg class="gh" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></div>
 </div></nav>
 <div class="g-menu" id="gMenu" role="dialog" aria-modal="true" aria-labelledby="gMenuTitle" hidden>
   <div class="wrap g-menu__in">
     <h2 class="vh" id="gMenuTitle">Menu</h2>
-    <p class="g-menu__about"><b>AINRA</b> — Agent Identity &amp; Naming Registry Authority. An open standard, held by no one.</p>
+    <p class="g-menu__about"><b>AINRA</b> stands for Agent Identity &amp; Naming Registry Authority. It’s an open standard that anyone may use.</p>
     <div class="g-menu__cols">
       <div class="g-menu__col">
         <p class="g-menu__k">Navigation</p>
         <ul class="g-menu__big">
           <li><a href="verify.html">Verify</a><ul><li><a href="verify.html#try">↳ Try a passport</a></li><li><a href="docs.html#verify">↳ How a check works</a></li></ul></li>
           <li><a href="get.html">Network</a><ul><li><a href="world.html">↳ See it live</a></li></ul></li>
-          <li><a href="landscape.html">Landscape</a></li>
+          <li><a href="landscape.html">Comparison</a></li>
           <li><a href="control.html">Control room</a></li>
-          <li><a href="foundation.html">Foundation</a><ul><li><a href="foundation.html#access">↳ Join the founding table</a></li></ul></li>
+          <li><a href="foundation.html">Foundation</a><ul><li><a href="foundation.html#access">↳ Get involved</a></li></ul></li>
           <li><a href="docs.html">Docs</a><ul><li><a href="standard.html">↳ The Standard</a></li><li><a href="docs.html#install">↳ Install</a></li></ul></li>
         </ul>
       </div>
       <div class="g-menu__col">
-        <p class="g-menu__k">The record, as published</p>
+        <p class="g-menu__k">The public record</p>
         <dl class="g-menu__kv">
           <div><dt>Passports in the record</dt><dd data-stamp="issued">23</dd></div>
           <div><dt>Registrars</dt><dd data-stamp="registrars">2</dd></div>
           <div><dt>Revoked</dt><dd data-stamp="revoked">14</dd></div>
-          <div><dt>Witnesses</dt><dd>0 · <a href="https://github.com/AINRA-organization/ainra/blob/main/outreach/WITNESS-CALL.md">recruiting</a></dd></div>
+          <div><dt>Witnesses</dt><dd>0, <a href="https://github.com/AINRA-organization/ainra/blob/main/outreach/WITNESS-CALL.md">be the first</a></dd></div>
         </dl>
         <p class="g-menu__note">Read from <a href="net/registry.json">net/registry.json</a>.</p>
       </div>
@@ -239,11 +239,11 @@ addEventListener("pagereveal",function(e){if(e.viewTransition)document.documentE
         <p class="g-menu__k">Quick links</p>
         <ul class="g-menu__small">
           <li><a href="https://github.com/AINRA-organization/ainra">Source on GitHub</a></li>
-          <li><a href="news.html">News: releases, rules, security</a></li>
+          <li><a href="news.html">News</a></li>
           <li><a href="standard.html">Read the Standard</a></li>
           <li><a href="get.html#browse">Browse the record</a></li>
           <li><a href="RELEASE-VERIFY.md">Verify a release</a></li>
-          <li><a href="llms.txt">For AI agents: llms.txt</a></li>
+          <li><a href="llms.txt">llms.txt, for AI agents</a></li>
           <li><a href="mailto:info@ainra.org">info@ainra.org</a></li>
         </ul>
       </div>
@@ -253,14 +253,14 @@ addEventListener("pagereveal",function(e){if(e.viewTransition)document.documentE
 
 <header class="gi-hero" id="g-top">
   <div class="wrap">
-    <nav class="gi-sub" aria-label="On this page"><span class="gi-sub__k">AINRA / Standard</span><a href="#g-the-standard-v5-1-in-full">The Standard — v5.1, in full</a></nav>
+    <nav class="gi-sub" aria-label="On this page"><span class="gi-sub__k">AINRA / Standard</span><a href="#g-the-standard-v5-1-in-full">The full text of v5.1</a></nav>
     <h1 class="gi-title" aria-label="Standard"><span style="--i:0">S</span><span style="--i:1">t</span><span style="--i:2">a</span><span style="--i:3">n</span><span style="--i:4">d</span><span style="--i:5">a</span><span style="--i:6">r</span><span style="--i:7">d</span></h1>
 <aside class="g-side" id="gSide" aria-label="About this page" data-side>
   <div class="g-side__head"><span>Details</span><button class="g-side__x" type="button" aria-label="Close details" data-side-close>×</button></div>
   <ul>
-    <li><a href="#standard"><span>Version</span>v5.1 · July 2026 · the complete public text</a></li>
-    <li><a href="AINRA_I_The_Standard.md"><span>File</span>The canonical Standard, as one file</a></li>
-    <li><a href="docs.html#conformance"><span>Use</span>Implementable by anyone</a></li>
+    <li><a href="#standard"><span>Version</span>v5.1, from July 2026</a></li>
+    <li><a href="AINRA_I_The_Standard.md"><span>File</span>Download it as one file</a></li>
+    <li><a href="docs.html#conformance"><span>Use</span>Anyone may implement it</a></li>
   </ul>
 </aside>
 <button class="g-side__tab" type="button" aria-controls="gSide" aria-expanded="false" data-side-open>Details</button>
@@ -271,14 +271,14 @@ addEventListener("pagereveal",function(e){if(e.viewTransition)document.documentE
 <article class="doc">
   <section id="g-the-standard-v5-1-in-full" class="chap chap--flow" data-chapter="standard">
     <div class="chap__body">
-      <div class="sec-head"><div class="sec-head__row"><span class="earmark">THE STANDARD · V5.1 · IN FULL</span></div>
-        <div class="split"><h2 class="split__full" id="standard">The Standard — v5.1, in&nbsp;full</h2></div></div>
-    <p>The complete public specification. Implementable by anyone — no license, fee, or permission. Canonical file: <a href="AINRA_I_The_Standard.md" download>AINRA_I_The_Standard.md</a>.</p>
+      <div class="sec-head"><div class="sec-head__row"><span class="earmark">Version 5.1</span></div>
+        <div class="split"><h2 class="split__full" id="standard">The full text of the&nbsp;Standard</h2></div></div>
+    <p>This is the complete public specification. Anyone may implement it without paying or asking. You can also download the canonical file, <a href="AINRA_I_The_Standard.md" download>AINRA_I_The_Standard.md</a>.</p>
 <div class="specdoc"><p class="doc-masthead">AINRA — THE STANDARD</p>
 <h3>Agent Identity &amp; Naming Registry Authority · Master Specification v5.1 · July&nbsp;2026</h3>
 <p><i>Document I of III. Public. Supersedes and consolidates all prior specification versions (<span class="nw">v1–v5.0</span>) and the <span class="nw">one-pager</span>. This document names no third party anywhere; every example uses placeholder registrars by constitutional rule. Category: <b>the identity layer for autonomous AI</b>. Canonical description: &quot;The neutral root of AI agent identity.&quot; v5.1 changes: root cryptography reissued for assumption diversity (Part I, key architecture); delegated online signing named honestly; no semantic changes elsewhere.</i></p>
 
-<div class="sec-head"><div class="sec-head__row"><span class="earmark">PART 0 · PRINCIPLES</span></div><div class="split"><h2 class="split__full">PART 0 — PRINCIPLES (NORMATIVE, CONSTITUTIONAL)</h2></div></div>
+<div class="sec-head"><div class="sec-head__row"><span class="earmark">Part 0</span></div><div class="split"><h2 class="split__full">PART 0 — PRINCIPLES (NORMATIVE, CONSTITUTIONAL)</h2></div></div>
 
 <p><b>0.1 The problem, stated once.</b> The majority of internet traffic is automated; machine identities outnumber humans roughly 80:1 inside enterprises; most organizations cannot see their <span class="nw">agent-to-agent</span> traffic; and every major platform, network, and directory has shipped its own agent identity that no other system can verify. A legitimate agent cannot prove itself away from home; a malicious one banned in one place walks into the next; nothing stops a compromised fleet everywhere at once; and past one hop of delegation, no deployed protocol proves who authorized what. The missing piece is a root — the one component nobody can build alone.</p>
 
@@ -296,7 +296,7 @@ addEventListener("pagereveal",function(e){if(e.viewTransition)document.documentE
 
 <p><b>0.8 Login → decision.</b> The historical trust boundary was the login: one human, one prompt, one yes. Agents act continuously at machine volume, so the boundary moves to the decision — every action, evaluated in context. Division of labor: <b>the root standardizes every input to the decision</b> (identity, chain, authority, ceilings, live status — cached, <span class="nw">offline-capable</span>, <span class="nw">freshness-classed</span>); <b>the decision itself always belongs to the verifier.</b> The root never decides.</p>
 
-<div class="sec-head"><div class="sec-head__row"><span class="earmark">PART I · THE ROOT</span></div><div class="split"><h2 class="split__full">PART I — THE ROOT (AINRA)</h2></div></div>
+<div class="sec-head"><div class="sec-head__row"><span class="earmark">Part I</span></div><div class="split"><h2 class="split__full">PART I — THE ROOT (AINRA)</h2></div></div>
 
 <h3>1. The Charter — six prohibitions</h3>
 <p>Amendable only by supermajority within <i>every</i> constituency after twelve months of public comment:</p>
@@ -368,21 +368,21 @@ addEventListener("pagereveal",function(e){if(e.viewTransition)document.documentE
 <h3>10. Threat model (condensed register)</h3>
 <p><span class="nw">Root-key</span> compromise → threshold + standby + <span class="nw">ceremony-only</span> use. Registrar fraud → audits, monitors, wholesale <span class="nw">de-accreditation</span> with customer grace. Impersonation → <span class="nw">key-in-signature</span> binding + mTLS instance creds. Replay/theft → <span class="nw">minutes-TTL</span> local credentials. Delegation laundering → <span class="nw">dual-signed</span> narrowing chains (depth is not capped today). Sybil floods → L0 grants existence, not consequence. Revocation suppression → freshness classes fail closed. Log fork/rewrite → witness cosigning, open monitors. Jurisdictional coercion → custodian spread; namespace censorship is structurally impossible below quorum. Privacy attack → no PII at root; principals checked at the registrar and seen only as a digest; graph shows structure, never behavior. Capture of governance → constituency supermajorities, <span class="nw">12-month</span> comment, public everything. Price abuse → charter fee caps that only fall. Explorer manipulation → independence + <span class="nw">client-side</span> verification. <span class="nw">Metaphor-imported</span> failure modes (registrar <span class="nw">race-to-bottom</span>, registry price creep, <span class="nw">public-record</span> privacy conflict) → uniform tier standards + falling caps + <span class="nw">zero-PII</span> design, respectively. Successor standard emerges → <span class="nw">managed-migration</span> clause (Part V.4). Root institutional failure → <span class="nw">fork-readiness</span> drills; the standard outlives the institution.</p>
 
-<div class="sec-head"><div class="sec-head__row"><span class="earmark">PART II · THE PUBLIC RECORD &amp; EXPLORERS</span></div><div class="split"><h2 class="split__full">PART II — THE PUBLIC RECORD &amp; EXPLORERS</h2></div></div>
+<div class="sec-head"><div class="sec-head__row"><span class="earmark">Part II</span></div><div class="split"><h2 class="split__full">PART II — THE PUBLIC RECORD &amp; EXPLORERS</h2></div></div>
 
 <p>The record — every passport, registrar, checkpoint, revocation — is public, <span class="nw">witness-cosigned</span>, and shows <b>what exists, never what agents did</b>. Independent explorers render it; <b>the root operates no explorer and funds none.</b> Explorer requirements (any implementation claiming conformance): facts, never scores; no rankings, ads, or promotion; mechanical ordering, labeled; structurally identical registrar pages; every fact one click from its cryptographic proof; <span class="nw">client-side</span> verification available (&quot;don&#x27;t trust, verify&quot;); <span class="nw">open-source</span> and mirrorable. Search grammar: free text plus typed prefixes <code>name: lineage: operator: registrar: log: witness: tier: class:</code>, grouped by object type, ordered by recency, zero personalization. Freshness SLOs: <span class="nw">log-to-page</span> &lt;30 s; <span class="nw">revocation-to-page</span> &lt;5 s. Root→explorer interface: public endpoints only, identical to what any mirror receives — no funding, staffing, instruction, emphasis, or private channel.</p>
 
-<div class="sec-head"><div class="sec-head__row"><span class="earmark">PART III · INTEROP PROFILES</span></div><div class="split"><h2 class="split__full">PART III — INTEROP PROFILES (GENERIC)</h2></div></div>
+<div class="sec-head"><div class="sec-head__row"><span class="earmark">Part III</span></div><div class="split"><h2 class="split__full">PART III — INTEROP PROFILES (GENERIC)</h2></div></div>
 
 <p>How existing layers plug in without replacement — keep what you built, gain everyone else: <b>payment networks</b> keep tokens and checkout; <span class="nw">key-directory</span> lookups resolve through the root; gain <span class="nw">cross-network</span> recognition and the shared switch. <b>Runtime identity/control planes</b> keep gateways and <span class="nw">per-action</span> policy; consume the record as the standardized input to every decision; gain <span class="nw">cross-boundary</span> trust. <b>Edge/bot defense</b> keeps signature checks; mirrors the root directory behind them; gains operator/tier/status behind every signature — a welcome lane. <b>Enterprise identity</b> keeps internal directories; mints a passport at <span class="nw">boundary-crossing</span>; internal chains feed the authority chain. <b><span class="nw">On-chain</span> registries</b> keep permissionless registration; entries <span class="nw">auto-map</span> to <span class="nw">L0–L1</span>; transfers logged; gain <span class="nw">off-chain</span> acceptance. <b>Merchants/APIs</b>: one verify middleware plus a tier floor — an afternoon. <b>Insurers/auditors</b> read passports, chains, logs — attributable history, the raw material for pricing agents. <b>Regulators</b> recognize tiers and classes and read the same public logs as anyone — oversight without operating anything or holding anyone&#x27;s data.</p>
 
-<div class="sec-head"><div class="sec-head__row"><span class="earmark">PART IV · THE FIRST REGISTRAR</span></div><div class="split"><h2 class="split__full">PART IV — THE FIRST REGISTRAR (ARM&#x27;S-LENGTH)</h2></div></div>
+<div class="sec-head"><div class="sec-head__row"><span class="earmark">Part IV</span></div><div class="split"><h2 class="split__full">PART IV — THE FIRST REGISTRAR (ARM&#x27;S-LENGTH)</h2></div></div>
 
 <p><b>Meridian</b> (named here as required disclosure — never in examples, defaults, or interfaces) exists to prove the flows and seed the market, under posture declared honestly: an issuer, therefore not neutral, therefore kept <b>outside, visible, and <span class="nw">equal-footed</span>.</b> Obligations: (i) identical public rules, fees, audits, timelines as every registrar; (ii) zero <span class="nw">non-public</span> access; (iii) never appears in root examples, defaults, or interfaces (Charter 6, S7); permitted distinctions are &quot;first&quot; and &quot;reference,&quot; both expiring; its materials may carry the standard attribution mark — <b>&quot;Built on the AINRA open standard&quot;</b> — available to every registrar identically, direction strictly <span class="nw">one-way</span> (registrars reference the standard; the root displays no one&#x27;s mark); (iv) conflicts register, interlocks (target zero), and <span class="nw">inter-body</span> payments published annually; (v) <span class="nw">open-sources</span> its full registrar stack (&quot;registrar-in-a-box&quot;) to seed competitors; (vi) recurring <b>sunset review</b> until ordinary — continue as <span class="nw">one-of-many</span>, spin fully out, or wind down. Scope: <span class="nw">L1–L3</span> only; the licensed L4 lane belongs to regulated registrars. Mechanically it is a registrar in the full Part 0.5 sense: every issuance registers into the root; every customer may leave with history intact.</p>
 
 <p><b><span class="nw">Inter-body</span> interface table (all published):</b> Root→registrars: rulebook, contract, fees, audits — identical for all; never leads, capital, or preview access. Root→explorers: public endpoints only. Registrar↔explorer: none beyond public data. Any exception: none permitted; exceptions are the scandal.</p>
 
-<div class="sec-head"><div class="sec-head__row"><span class="earmark">PART V · GOVERNANCE, ECONOMICS, ROADMAP</span></div><div class="split"><h2 class="split__full">PART V — GOVERNANCE, ECONOMICS, ROADMAP</h2></div></div>
+<div class="sec-head"><div class="sec-head__row"><span class="earmark">Part V</span></div><div class="split"><h2 class="split__full">PART V — GOVERNANCE, ECONOMICS, ROADMAP</h2></div></div>
 
 <p><b>1. Bodies.</b> AINRA is constituted as an <b>international, <span class="nw">member-governed</span>, <span class="nw">non-profit</span> federation</b> : legitimacy flows <i>from</i> the members, the rules bind only those who join, and the federation itself never competes with them. Membership classes span the whole ecosystem: <b>issuer members</b> (accredited registrars of every class), <b>attestor members</b> (<span class="nw">principal-proof</span> providers), <b>verifier members</b> (edges, gateways, merchants, control planes), <b>resolution and data members</b>, <b>witness members</b>, and <b><span class="nw">public-interest</span> members</b> — each class a constituency in the assembly, which elects the board under charter constraints; membership dues are the capped <span class="nw">per-lineage</span> fees of §2, identical within class. Custodians (keys) and witnesses (logs) remain structurally separate from board and assembly alike. Everything material is public: statutes, minutes, budgets, audits, fee schedules, and ceremonies (recorded). Existing identity systems join as members through the door that fits their function — an issuer&#x27;s credentials upgrade in place to passports, an attestor&#x27;s proof becomes a <span class="nw">first-class</span> field available through every registrar, a verifier consumes the record — so federation replaces the quadratic cost of pairwise integrations with a single membership.</p>
 
@@ -406,15 +406,15 @@ addEventListener("pagereveal",function(e){if(e.viewTransition)document.documentE
 
 <footer class="g-foot">
   <div class="g-foot__end">
-    <p class="g-foot__line">Verify an agent.<br> Then try to forge&nbsp;one.</p>
-    <p class="g-foot__sub">The real verifier runs in your browser. Nothing is uploaded, and checking is free.</p>
-    <a class="g-foot__cta" href="verify.html#try">Try it, 20&nbsp;seconds</a>
+    <p class="g-foot__line">Check a passport.<br> Then try to forge&nbsp;one.</p>
+    <p class="g-foot__sub">The real verifier runs right in your browser. It costs nothing, and nothing you do there is uploaded.</p>
+    <a class="g-foot__cta" href="verify.html#try">Try it in 20&nbsp;seconds</a>
   </div>
   <div class="g-foot__in">
     <div class="g-foot__l">
       <p>© 2026 AINRA contributors.<br><span class="nw">Apache-2.0</span> OR MIT.</p>
       <hr>
-      <p class="g-foot__mean"><b>AINRA</b> — Agent Identity &amp; Naming Registry Authority. The neutral root of AI agent identity. Founding 2026.</p>
+      <p class="g-foot__mean"><b>AINRA</b> stands for Agent Identity &amp; Naming Registry Authority. We’re building a neutral root for the identity of AI agents.</p>
       <hr>
       <span class="foot-motion"><button class="motion-btn" type="button" data-motion-toggle aria-pressed="true" hidden><svg class="i-on" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 2h2v8H3zM7 2h2v8H7z" fill="currentColor"/></svg><svg class="i-off" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 2v8l7-4z" fill="currentColor"/></svg><span data-motion-label>Motion: on</span></button></span>
       <hr>
@@ -430,7 +430,7 @@ addEventListener("pagereveal",function(e){if(e.viewTransition)document.documentE
         <ul>
           <li><a href="standard.html">The standard</a></li>
           <li><a href="ainra-cli-v0.4.0.zip">Reference CLI v0.4.0</a></li>
-          <li><a href="https://github.com/AINRA-organization/ainra" rel="noopener">Source — the full reference impl</a></li>
+          <li><a href="https://github.com/AINRA-organization/ainra" rel="noopener">Source code</a></li>
           <li><a href="index.html#passport">The passport</a></li>
           <li><a href="verify.html#authority">Authority model</a></li>
           <li><a href="docs.html">Docs</a></li>
@@ -441,8 +441,8 @@ addEventListener("pagereveal",function(e){if(e.viewTransition)document.documentE
         <ul>
           <li><a href="verify.html#align">Where you plug in</a></li>
           <li><a href="verify.html#tiers">Assurance tiers</a></li>
-          <li><a href="docs.html#install">Onboard an agent</a></li>
-          <li><a href="landscape.html">The landscape</a></li>
+          <li><a href="docs.html#install">Set up an agent</a></li>
+          <li><a href="landscape.html">How others do it</a></li>
           <li><a href="news.html">News</a></li>
           <li><a href="get.html#get">Run a registrar</a></li>
         </ul>
@@ -453,7 +453,7 @@ addEventListener("pagereveal",function(e){if(e.viewTransition)document.documentE
           <li><a href="docs.html#one-root">What the root does</a></li>
           <li><a href="docs.html#charter">Charter</a></li>
           <li><a href="foundation.html#plan">The plan</a></li>
-          <li><a href="docs.html#faq">FAQ</a></li>
+          <li><a href="docs.html#faq">Questions</a></li>
           <li><a href="foundation.html#access">Get involved</a></li>
           <li><a href="mailto:info@ainra.org">info@ainra.org</a></li>
           <li><a href="mailto:mihail@ainra.org">mihail@ainra.org</a></li>
@@ -474,11 +474,11 @@ addEventListener("pagereveal",function(e){if(e.viewTransition)document.documentE
     </div>
   </div>
   <div class="status g-foot__status">
-    <span class="live">ROOT STATUS: <span class="nw">PRE-CEREMONY</span></span>
-    <span>LOGS SEALED: 0 · WITNESSES: 0 — <span class="nw">SPLIT-VIEW</span> GUARANTEE NOT IN FORCE · <a href="https://github.com/AINRA-organization/ainra/blob/main/outreach/WITNESS-CALL.md">RECRUITING</a> · SPEC PUBLIC · CLI v0.4.0</span>
-    <span>ISSUES NOTHING · SCORES NOTHING · SEES NO PII · FAVORS NO ONE</span>
-    <span class="rclock" data-record-clock><span class="rclock__l"><span class="rclock__k">PUBLISHED RECORD</span> <span data-stamp="published-iso"><span class="nw">2026-12-23T19:49:57Z</span></span></span><span class="rclock__s"><span class="rclock__k">RECORD</span> <span data-stamp="published-date"><span class="nw">2026-12-23</span></span></span><span data-rc-more hidden> · <span class="rclock__l"><span class="rclock__k">AGE</span> <span data-rc-age></span></span><span class="rclock__s" data-rc-days></span> · <b data-rc-state></b></span></span>
-    <span class="openbadge"><svg viewBox="0 0 160 160" aria-hidden="true" style="color:#8A93A0"><use href="#ainra-crest"/></svg>An open standard · held by no one</span>
+    <span class="live">This is a test network. The key ceremony for the real root hasn’t happened yet.</span>
+    <span>No independent witness signs the log yet, so a registrar could show two people two different logs and nothing would catch it. <a href="https://github.com/AINRA-organization/ainra/blob/main/outreach/WITNESS-CALL.md">We’re looking for witnesses.</a></span>
+    <span>The root issues no passports, scores no agents and never sees personal data.</span>
+    <span class="rclock" data-record-clock><span class="rclock__l"><span class="rclock__k">Record published</span> <span data-stamp="published-iso"><span class="nw">2026-12-23T19:49:57Z</span></span></span><span class="rclock__s"><span class="rclock__k">Record from</span> <span data-stamp="published-date"><span class="nw">2026-12-23</span></span></span><span data-rc-more hidden><span class="rclock__l">(<span data-rc-age></span> ago)</span> <b data-rc-state></b></span></span>
+    <span class="openbadge"><svg viewBox="0 0 160 160" aria-hidden="true" style="color:#8A93A0"><use href="#ainra-crest"/></svg>An open standard that anyone may use</span>
   </div>
   <svg class="g-foot__mark" viewBox="0 0 1000 224" aria-hidden="true" focusable="false"><text x="0" y="219" font-size="302" textLength="1000" lengthAdjust="spacing">AINRA</text></svg>
 </footer>

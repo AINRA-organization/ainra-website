@@ -1,8 +1,8 @@
 openapi: 3.1.0
 info:
-  title: AINRA registrar — public door + read API
+  title: "AINRA registrar: public door and read API"
   version: 1
-  description: "A registrar-box's HTTP surface. READ endpoints are open. The PUBLIC DEMO DOOR (POST /demo/issue, /demo/renew, /demo/revoke, /demo/link, /demo/link/revoke) needs no token, is rate-limited, staging/TEST-ROOT only, and mints/revokes only a low-tier specimen — so a stranger completes the whole lifecycle safely. Operator writes (/issue,/renew,/revoke) require a bearer token (see the console spec). There is NO verify REST API: GET /present returns the signed bundle and you verify it LOCALLY."
+  description: "A registrar-box's HTTP surface. READ endpoints are open. The PUBLIC DEMO DOOR (POST /demo/issue, /demo/renew, /demo/revoke, /demo/link, /demo/link/revoke) needs no token, is rate-limited, staging/TEST-ROOT only, and mints/revokes only a low-tier specimen, so a stranger completes the whole lifecycle safely. Operator writes (/issue,/renew,/revoke) require a bearer token (see the console spec). There is NO verify REST API: GET /present returns the signed bundle and you verify it LOCALLY."
 servers:
   -
     url: "http://127.0.0.1:4907"
@@ -69,19 +69,19 @@ paths:
           description: OK
   /links:
     get:
-      summary: The whole link index with inclusion proofs (D-078) — fetched whole; there is no lookup by key.
+      summary: The whole link index with inclusion proofs (D-078). It is always fetched whole, and there is no lookup by key.
       responses:
         200:
           description: OK
   /decision-heads:
     get:
-      summary: Every logged decision head (D-081), each with its inclusion proof under one checkpoint — fetched whole.
+      summary: Every logged decision head (D-081), each with its inclusion proof under one checkpoint. It is always fetched whole.
       responses:
         200:
           description: OK
   /decision-head:
     post:
-      summary: "Log a gate's signed decision head (D-081). Open: the statement authenticates itself. A gate's head never goes backwards here. Answers a receipt — the statement, its leaf and an inclusion proof under a signed checkpoint."
+      summary: "Log a gate's signed decision head (D-081). Open: the statement authenticates itself. A gate's head never goes backwards here. Answers with a receipt: the statement, its leaf and an inclusion proof under a signed checkpoint."
       requestBody:
         required: true
         content:

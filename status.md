@@ -1,233 +1,230 @@
-<!-- Generated markdown mirror of foundation.html — do not edit; regenerate with `make site` (tools/site-mirrors.mjs). -->
-# AINRA — Foundation & status
+<!-- Generated markdown mirror of foundation.html, do not edit; regenerate with `make site` (tools/site-mirrors.mjs). -->
+# What works at AINRA today
 
-/01 · REAL TODAY
+/01
 
-## Honest status.
+## What works today
 
-THE MARKS ON THIS PAGE
+What the marks mean
 
-- DONE · SIGNED · WILL NOT CHANGE
+- Done and signed
 
-- IN FORCE · RUNNING
+- Running now
 
-- PENDING · INVITED · NOT YET SETTLED
+- Not finished yet
 
-- ZERO · NOTHING THERE YET
+- Still at zero
 
-Each mark is a Game-of-Life pattern running on a 5×5 grid (B3/S23): a still block, a travelling glider, an oscillating blinker, an empty grid.
+The marks are patterns from Conway’s Game of Life (B3/S23) on a 5×5 grid. The finished one stands still, the running one glides, the unfinished one blinks and the last grid is empty.
 
-NOTHING ON THIS SITE IS SIMULATED WITHOUT SAYING SO · NUMBERS ARE MEASURED OR THEY ARE ABSENT
+If something on this site is simulated, it says so next to it.
 
-This page states exactly what exists — nothing more. It changes only when reality does. If anything here ever disagrees with reality, that is a bug: tell us.
+Here is what we have built and what is still missing. If you find anything on this page that isn’t true, please tell us, because we treat that as a bug.
 
-UPDATED 2026-11-25 · THE NUMBERS BELOW THE REGISTER COME FROM THE PUBLISHED RECORD 2026-12-23 · AGE ·
+Updated 2026-11-25. The numbers under this list come from the record published 2026-12-23 ( ago)
 
-### STANDARD v5.1 — PUBLIC ✓
+### STANDARD v5.1, PUBLIC ✓
 
-The complete normative specification. Read it or take the canonical file.
+This is the whole specification. Read it here or download the canonical file.
 
-### REFERENCE CLI v0.4.0 — WORKING ✓
+### REFERENCE CLI v0.4.0, WORKING ✓
 
-Zero-dependency, real signatures, hash-chained log; catches forged tiers and rewritten history live. Download.
+A small command-line tool with real signatures and a hash-chained log. It needs nothing but Node, and you can watch it catch a forged tier or a rewritten history. Download it.
 
-### REFERENCE IMPLEMENTATION PUBLIC · NINETEEN SIGNED RELEASES
+### REFERENCE IMPLEMENTATION PUBLIC, TWENTY-ONE SIGNED RELEASES
 
-The full stack — issuance, transparency log, witness quorum, revocation, verifier SDK — is public with nineteen signed, board-proven releases — the current one is v0.11.0. A stranger's cold clone passes every gate: the repository.
+All of our code is public, from issuing and logging a passport to revoking and checking it. We’ve made twenty-one signed releases so far, and v0.11.1 is the current one. If you clone the repository on a fresh machine, every check in it passes there too.
 
-### GENESIS ROOT MINTED · OPERATOR-RUN
+### THE ROOT MADE BY ONE OPERATOR
 
-A FROST 5-of-9 + SLH-DSA dual-root exists; the network runs under it and passports verify root-dark, trusting only the root (make genesis-verify). The distributed public ceremony across independent custodians — plus the external verifiers and soak — is the remaining real-world milestone.
+We have made a root with two keys, one split among nine shares of which any five can sign (FROST) and one post-quantum (SLH-DSA). The test network runs under it, and you can check a passport against the root alone, with our servers switched off (make genesis-verify). What’s missing is the public ceremony, where independent custodians each hold a share, together with the outside verifiers and the 14-day soak.
 
-### WITNESSES 0 OPERATORS — GAP
+### WITNESSES 0 OPERATORS TODAY
 
-This control has no operators, so the guarantee it provides is not in force today. Witness cosignatures are what would stop the root showing one history to one party and a different one to another. The machinery is built, rehearsed and drilled on every board — an injected fork is refused by a quorum — but a quorum of zero certifies nothing, so for now you are trusting us not to equivocate rather than being able to check. Being the first takes one command: bash kits/witness/be-a-witness.sh. Take the seat.
+The witnesses have no operators, so the guarantee they give is not in force today. A witness signs our log as well, and that is what would stop the root from showing you one history and somebody else another. We’ve built this part and we test it on every release: when we plant a forked log, a quorum of witnesses refuses it. But without real witnesses you have to trust us not to do that, because you can’t check it. You can be the first with one command, bash kits/witness/be-a-witness.sh. Tell us you’re interested.
 
 ### EXTERNAL VERIFIERS INVITED
 
-The drop-in verifier kit and the self-serve conformance programme are published; third parties verify — and attest — on their own infrastructure. Attestations so far: 0 of the 3 needed. Want a seat? Join the founding table.
+The verifier kit and the conformance tests are published, so anyone can check our work on their own machines and sign what they found. We need 3 such statements and have 0 so far. Would you do one?
 
-### CONFORMANCE 1187/1187 ✓
+### CONFORMANCE 1221/1221 ✓
 
-Three implementations — Rust, TypeScript and Python — agree on all 1187 CC0 conformance vectors, byte-for-byte, on verdict and reason; a fourth, the reference CLI, agrees on canonical encoding. Reproduced with one command (make diff) in the reference repository; the vector corpus is published alongside it.
+We wrote the verifier three times, in Rust, TypeScript and Python. All three give the same verdict and the same reason on all 1221 CC0 conformance vectors, byte for byte. A fourth program, the reference CLI, agrees with them on the canonical encoding. You can repeat this with make diff in the repository, where the vectors are published too.
 
-### REVOCATION <60s [MEASURED]
+### REVOCATION MEASURED ON ONE MACHINE
 
-Revocation propagation measured under 60 seconds, fail-closed, in networked drills of the reference stack (make soak-smoke). The 14-day multi-region soak runs at genesis.
+In our soak drill (make soak-smoke) three verifiers on one machine, each fetching a fresh status list for every check, refused a revoked passport in under 60 seconds. At the strictest setting a verifier may use a list up to 30 seconds old, and by default up to five minutes old. The long test, 14 days in several regions, runs when the real root starts.
 
-registrars—
+registrars…
 
-passports issued—
+passports issued…
 
-revoked—
+revoked…
 
-checkpoint height—
+checkpoint height…
 
-PRODUCTION LOGS SEALED—UNTIL GENESIS
+production logs sealed0until the real root starts
 
-STAGING NETWORK · TEST-ROOT · published record
+STAGING network with a TEST-ROOT, published record
 
-RECORD PUBLISHED —
+Record …
 
-The same read contract AINRAscan and any mirror use — a staging TEST-ROOT, not production. Point it at a network you run with ?net=<url> and these numbers go live. Production logs sealed: 0 until genesis.
+These numbers come from the same files that every mirror reads, and they describe the test network. If you run a network of your own, add ?net=<url> to the address and you’ll see its numbers here. Production logs sealed: 0.
 
-The contract at — did not answer, so
-nothing above is live right now. Everything else on this site still proves what it proves — the verifier, the
-vectors and the signatures are checked on your machine, not on ours. To run the network yourself:
-make stage-install (or make genesis-local for a one-shot local world).
+The network at … did not answer, so the numbers above are not live right now. You can still check the verifier, the vectors and the signatures, because that happens on your machine. To run the network yourself, use make stage-install, or make genesis-local for a quick local one.
 
 /02
 
-## The organization.
+## The organization
 
-Neutral ground where competing issuers become one network without becoming one company. Legitimacy flows from members; the federation never competes with them. Member-governed, non-profit.
+Registrars compete with each other, but they need one network that all of them can trust. We want that network to belong to its members, in a non-profit that never competes with them. The registrars do the earning. The foundation isn’t registered yet, so this is the plan.
 
 Members
 
-### Every seat is a class.
+### Who the members are
 
-Issuers, attestors, verifiers, resolution & data providers, witnesses, and public-interest members — each class a constituency in the assembly, which elects the board under charter constraints.
+Issuers, attestors, verifiers, witnesses, companies that provide data and name resolution, and members who speak for the public interest. Each group has its own part in the assembly. The assembly elects the board, and the charter limits what the board can do.
 
 Separation
 
-### Keys and logs stand apart.
+### Who holds the keys
 
-Custodians (who hold key shares) and witnesses (who cosign the log) are structurally separate from board and assembly alike. No single person or institution can act alone.
+Custodians hold shares of the root’s key and witnesses sign the log. Neither of them sits on the board or in the assembly, so no person and no institution can act alone.
 
 Transparency
 
-### Everything material is public.
+### What gets published
 
-Statutes, minutes, budgets, audits, fee schedules, and ceremonies. The root records facts — never money, personal data, reputation, or judgment.
+The statutes, minutes, budgets, audits, fee schedules and ceremonies will all be public. The root keeps a record of facts. It doesn’t handle money or personal data, and it doesn’t judge anyone.
 
-AINRA is a proposal for that neutral root — one open standard anyone can run, own, or fork. Its founders are Mihail Georgiev and Eric, its co-founder. You are not asked to trust them: everything is public.
+For now AINRA is a proposal for that neutral root, written as an open standard that anyone can run or fork. Mihail Georgiev founded it with Eric, the co-founder. You don’t have to take their word for any of this, because the code and the record are public.
 
 /03
 
-## Genesis: how the root is born.
+## How the real root starts
 
-The production root does not exist until it is born in public — on camera, across independent custodians, with no single point of trust. Until then, everything runs on a labeled TEST-ROOT and says so.
-
--
-
-### The ceremony, rehearsed
-A FROST 5-of-9 threshold ceremony — any five of nine custodians can act together, no one alone, four compromised shares are useless. Rehearsed end-to-end across nine isolated processes with a reproducible transcript; an independent checker re-verifies every custodian.DONE · REPRODUCIBLEmake ceremony-rehearsal-multi · runbook: docs/genesis-day/RUNBOOK.md
+We’ll make the production root in public and on camera, with the key split among independent custodians. Until that day everything runs on a test root, and it is labelled TEST-ROOT wherever you see it.
 
 -
 
-### The recorded public ceremony
-Ceremony day is scripted from T−30 days to T+14: sealed hardware shown on camera, air-gapped ephemeral machines, shares generated that never leave them, commitments cross-read aloud. Any failed check aborts the day — publicly.PENDING · REAL-WORLD EVENTgo/no-go checklist · abort playbook · cutover plan — all published in the repo
+### The rehearsal
+Nine custodians will each hold a share of the key, and any five of them can sign together (FROST 5-of-9). One person alone can do nothing, and four stolen shares are useless. We’ve rehearsed the whole ceremony with nine isolated processes. You can reproduce the transcript, and a separate checker verifies every custodian again.DONE, REPRODUCIBLERun it with make ceremony-rehearsal-multi. The runbook is docs/genesis-day/RUNBOOK.md
+
+-
+
+### The public ceremony
+The script runs from 30 days before the ceremony to 14 days after it. Sealed hardware is opened on camera. Each share is made on a clean machine with no network, and it never leaves that machine. The custodians read the commitments to each other aloud. If one check fails, we stop for the day and say so in public.NOT HELD YETThe checklist, the plan for stopping and the plan for switching over are in the repository
 
 -
 
 ### Independent verifiers
-Three or more unaffiliated people each receive a fresh challenge no one can precompute, verify it on their own machines with the published tooling, and sign what they saw. Their attestations become permanent public evidence.RECRUITING · ≥3 STRANGERSchallenge kits minted · outreach ready · the ask is ~10 minutes
+We need three or more people with no ties to us. Each of them gets a fresh challenge that nobody could prepare for, checks it on their own machine with our published tools and signs what they saw. Their signed statements stay public for good.LOOKING FOR AT LEAST 3The kits are ready, and it takes about 10 minutes
 
 -
 
 ### The soak
-Fourteen days of measured revocation propagation across three regions, each region writing signed reports. The founding declaration refuses to render unless every claim resolves to real evidence.PENDING · 14 DAYS · 3 REGIONSplatform built and smoke-proven · the clock is the operator's button
+For fourteen days we measure how fast a revocation spreads across three regions, and each region writes signed reports. The founding declaration is produced by a program that won’t print it until every claim in it points to real evidence.NOT STARTED YETThe platform is built and has passed a short test
 
-Honesty rule: these three rows are real-world events, not code. Nothing on this site counts them done before they happen — production logs sealed today: 0.
+The last three have to happen in the real world, and we won’t call them done before they have. Production logs sealed today: 0.
 
 /04
 
-## Economics: who pays, who earns.
+## Who pays and who earns
 
-Companies buy passports for their agents from registrars. Registrars are independent companies: they set their own prices and keep what they earn. The root is paid by the registrars — a flat accreditation fee, the same for every registrar, and at most 10 cents per agent per year — and by grants at the start. Checking is free forever. Non-profit means the root's income runs the network instead of paying owners; it does not mean nobody earns. The fee can stay the same or fall, never rise: the goal is a root cheap enough that removing it costs more than keeping it, and at scale the fee falls toward the cost of keeping the records. Nothing is charged yet; the first fee schedule is signed on the day the real root is founded.
+Companies buy passports for their agents from registrars. Registrars are independent companies that set their own prices and keep what they earn. They pay the root a flat accreditation fee, the same for every registrar, and at most 10 cents per agent per year. Grants help at the start, and checking a passport is always free. The root is non-profit, so its income runs the network and doesn’t go to owners. The registrars are the ones who earn. The fee can fall but never rise, because we want the root to be so cheap that replacing it would cost more than keeping it. As the network grows, the fee should come down towards what it costs to keep the records. We charge nothing yet, and the first fee schedule will be signed on the day the real root is founded.
 
 /05
 
-## The road, planned to the end.
+## What comes next
 
-- NOW
+- Now
 
-### Prove
-External verifier trials against pre-registered gates; the standard filed in the open with the reference stack as its conformance suite. Three implementations already agree on all 1187 vectors on verdict and reason, and a fourth agrees on canonical encoding; a stranger can clone the repo and every gate passes.
+### Let others check it
+We’re asking outside people to verify our work, against criteria we wrote down beforehand, and we’re filing the standard in the open with our code as its test suite. Three implementations already agree on all 1221 vectors on verdict and reason, and a fourth agrees on the canonical encoding. Anyone can clone the repository and run every check.
 
-- NEXT
+- Next
 
-### Anchor
-Institutional co-conveners; charter ratification; the first public ceremony sealing log #1; two registrar classes issuing live; one revocation propagated worldwide, watchably.
+### Start the real root
+For this we need institutions that host the root together with us, and a charter they have agreed to. Then comes the public ceremony that seals the first log. After it we want two kinds of registrars issuing passports, and one revocation that you can watch spread around the world.
 
-- THE LONG MIDDLE
+- Later
 
-### Endure
-Adoption plateaus and pressure met with pre-decided responses. Principles fixed, pace flexible.
+### Keep going
+There will be years when growth stalls or somebody puts pressure on the root. We’re deciding now how to respond, so that nobody has to invent an answer on a bad day.
 
-- THE GOAL
+- In the end
 
-### Disappear
-Disappear means become unnecessary, not vanish. The goal isn't an ecosystem that depends on us; it's one that no longer needs us — a relay race, not a solo marathon. From outside it looks like verification as boring as the clock. Beyond that: generational key-succession ceremonies, fork-readiness drills, and a managed-migration clause — if a legitimately adopted successor emerges, the root's final duty is an orderly migration into it. The standard outlives whoever carries it; that is planned, not feared.
+### No longer need us
+We’d like the network to run without its founders, and checking an agent to be as ordinary as looking at a clock. Keys will have to pass from one generation of custodians to the next, and we’ll practise what happens if the network splits. If people one day choose a better successor, the root’s last job is to help everybody move there in good order.
 
-Take a founding seat →
+Get involved →
 What exists today
 
-/06 · INTERNET FREEDOM
+/06 Internet freedom
 
-## Proof for the people under pressure — without being watched.
+## For people under pressure
 
-Newsrooms, human-rights groups and activists face impersonation and surveillance first. AINRA gives them certainty about the software they deal with, and the check itself tells no one anything.
+Newsrooms, human-rights groups and activists are often the first to be impersonated or watched. With AINRA they can find out whose software they’re dealing with, and nobody learns that they checked.
 
 /01
 
-### A real tool, not a decoy.
+### Is this agent really theirs?
 
-Check that an agent belongs to the organisation it names, and not to an impersonator or a spoofed bot: the passport carries its operator, proven to an accredited registrar.
+You can check which organisation an agent names, and how well that was checked. The passport carries a level. Under the Standard, the operator has to prove its identity to an accredited registrar from L2 on. At L0 only the key is checked. The operators on today’s test network are invented examples.
 
 /02
 
-### A check that calls no one.
+### Nobody sees the check
 
-Signatures and revocation are checked on the verifier’s own machine, from public files. No request goes to us or anyone during a check, so there is no log of who checked whom.
+You check the signatures and the revocation on your own machine, from public files. Nothing is sent to us or to anyone else while you do it, so there’s no log of who checked whom.
 
 /03
 
-### A seized key, switched off.
+### If a key is taken
 
-If a device or an agent’s key is taken, one bit set in the signed status list (an IETF Token Status List) makes every verifier that checks refuse it — within its freshness class: a status no older than 30 seconds at F1 (measured end to end, under 60 seconds, in make soak-smoke), five minutes by default.
+When somebody seizes a device or an agent’s key, the registrar sets one bit in its signed status list (an IETF Token Status List), and every verifier that checks the list refuses the agent. By default that takes five minutes at most. At the strictest setting, F1, the status may be no older than 30 seconds. In make soak-smoke three verifiers on one machine, each fetching a fresh list for every check, refused a revoked passport in under 60 seconds.
 
 /04
 
-### No single owner, two signatures.
+### Two signatures and nine key holders
 
-Every passport is signed twice, Ed25519 and ML-DSA-65, so it holds even if one scheme falls — including to a future quantum computer. The root is built to be held 5-of-9 by independent custodians; today it is pre-ceremony, with no witnesses yet.
+Every passport is signed twice, with Ed25519 and with ML-DSA-65, so it still holds if one of them is broken, for example by a future quantum computer. Nine independent custodians are meant to share the root’s key, and five have to act together. That ceremony hasn’t happened yet, and there are no witnesses yet either.
 
 /07
 
-## Take a founding seat.
+## Get involved
 
-Join now and you help write the rules everyone inherits — you get the standard, the founding brief, and a direct line.
+If you join now, you help write the rules that everybody after you will use. We’ll send you the standard and the founding brief, and you can talk to us directly.
 
-IssuerLicense & issue passports
-VerifierGate decisions on the record
-AttestorProve identity claims
-WitnessCosign the public log
+IssuerIssue passports as a registrar
+VerifierCheck the agents that come to you
+AttestorCheck who is behind an agent
+WitnessSign the public log as well
 BuilderRun agents that carry passports
-OtherSomething else entirely
+OtherSomething else
 
-Pick your seat, then open your founding request.
+Pick one, then open your request.
 
-Take a seat →
+Open my request →
 
-Opens a public founding request on the source repository — in the open, like everything else here; nothing is stored on any server we run.
+This opens a public issue in our GitHub repository. We don’t store anything on a server of our own.
 
-READ THE STANDARD FIRST →
+Read the Standard first →
 
-/08 · RELEASE INTEGRITY
+/08
 
-## Verify what you download.
+## Check what you download
 
-Every release is signed, and — the stronger check — reproducible: you rebuild the conformance corpus byte-for-byte from the tagged source and trust the bytes, not us.
+We sign every release. You can go further and rebuild the conformance corpus from the tagged source, and it comes out the same to the last byte. After that you don’t need to trust our signature.
 
 ### Signing key
 
 SHA256:V1ZbCNdPDEe5plpYq07dGCsoensF4Q+MPPQQkcj5pi4
 
-SSH Ed25519 · public key pinned in-repo (release/ainra-release.pub) · private key offline.
+It’s an SSH Ed25519 key. The public half is in the repository (release/ainra-release.pub) and the private half is kept offline.
 
 ### How to verify
 
-Check the signature, then rebuild from source (make repro) and diff the manifest — no key needed for the strong proof.
+Check the signature, then rebuild from source with make repro and compare the manifest. The rebuild needs no key at all.
 
-The full guide — RELEASE-VERIFY.md →
+Read the full guide, RELEASE-VERIFY.md →

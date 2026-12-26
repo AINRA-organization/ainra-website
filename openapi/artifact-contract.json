@@ -3,7 +3,7 @@
   "info": {
     "title": "AINRA public artifact contract (READ)",
     "version": "1",
-    "description": "The public, cacheable, CORS-enabled READ surface a verifier/mirror/explorer consumes. No auth, no writes. There is NO verification endpoint here — verification is LOCAL: fetch these signed facts and check them yourself with @ainra/sdk (~5 lines). Responses carry X-AINRA-Network and X-AINRA-Root banner headers."
+    "description": "The public, cacheable, CORS-enabled READ surface a verifier/mirror/explorer consumes. No auth, no writes. There is NO verification endpoint here, because verification is LOCAL. Fetch these signed facts and check them yourself with @ainra/sdk (~5 lines). Responses carry X-AINRA-Network and X-AINRA-Root banner headers."
   },
   "servers": [
     {

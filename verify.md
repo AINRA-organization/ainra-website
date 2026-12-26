@@ -1,66 +1,66 @@
-<!-- Generated markdown mirror of verify.html — do not edit; regenerate with `make site` (tools/site-mirrors.mjs). -->
-# AINRA — Verify
+<!-- Generated markdown mirror of verify.html, do not edit; regenerate with `make site` (tools/site-mirrors.mjs). -->
+# Verify an AINRA passport
 
-For verifiers & builders
+For anyone who lets agents in
 
-## Check theirs.Trust the source, not us.
+## Checking anagent’s passport
 
-One half of the loop — prove yours is the other. The check runs on your machine; nothing reaches us.
+When an agent comes to your service, you can check its passport on your own machine. It takes milliseconds, and it still works when our root is offline, because everything you need is a public file you already hold.
 
-Every check runs locally, from public artifacts, in milliseconds — offline-capable, with the root dark. Verification never reports to anyone.
+We never find out that you checked. If you want a passport for an agent of your own, go to Network.
 
-- 1 · PRESENTThe agent's request arrives signed; the signature names its passport key.
+- 1. The agent asksIts request arrives signed, and the signature says which passport key made it.
 
-- 2 · CHECK THE CHAINPassport → registrar → root, plus the authority chain to its anchor. Cached keys, milliseconds.
+- 2. You check who vouchedYou follow the signatures from the passport to the registrar and on to the root, with keys you already have. You also follow who gave the agent its authority.
 
-- 3 · CHECK STATUSFresh revocation proof and inclusion in the registrar's signed log. In good standing, right now.
+- 3. You check it still countsA fresh status list tells you the passport hasn’t been revoked, and a proof shows it’s in the registrar’s signed log.
 
-- 4 · DECIDEYour policy: tier floor, accepted authority classes, required scopes, fail-open or closed.
+- 4. You decideIt’s your policy. You choose the lowest level you accept, what kinds of authority you allow, which permissions you need and what happens when a check can’t finish.
 
-PROPOSED VERIFICATION PROFILE — NOT YET IN THE STANDARD (v5.1 defines proof freshness only for L3–L4)
+How fresh the status must be. This is a proposal and not in the Standard yet: v5.1 sets a limit only for L3 and L4.
 
-### F1 PAYMENTS-GRADE
+### F1 For payments
 PROPOSED
 
-Requires a signed fresh status head no older than 30 seconds. Missing or stale? The check fails closed.
+The signed status may be no older than 30 seconds. If it’s missing or older, the check refuses.
 
-### F2 STANDARD
+### F2 For most services
 PROPOSED
 
-Status list no older than five minutes, with signed deltas applied. Stale? Fails closed.
+The status list may be up to five minutes old, with signed updates applied. An older one is refused.
 
-### F3 OFFLINE
+### F3 Without a network
 PROPOSED
 
-Air-gapped verification against a cached list up to 24 hours old — still cryptographically complete, still fail-closed.
+You check against a saved list that is up to 24 hours old. All the signatures are still checked, and after 24 hours the check refuses.
 
-- REAL TODAY — THE REFERENCE CLIA zero-dependency command-line tool with real signatures and a hash-chained local log. It issues, verifies and revokes — and it catches tampering live: a forged tier and a rewritten log line are both rejected with the exact reason. Download v0.4.0 and try to break it.
+- You can use today: the reference CLIIt’s a small command-line tool that needs only Node. It issues, checks and revokes passports with real signatures and keeps its own hash-chained log. Change somebody’s tier or rewrite a line in the log, and it tells you exactly why it refuses. Download v0.4.0 and try to break it.
 
-- REAL TODAY — THE FULL IMPLEMENTATIONVerify in five lines with the SDK (@ainra/sdk on npm, ainra on PyPI), a fail-closed middleware gate, registrar-in-a-box in one command, and the complete conformance vector set — published under CC0, so conformance never needs anyone's permission.
+- You can use today: the full codeWith the SDK (@ainra/sdk on npm, ainra on PyPI) you can check a passport in five lines. There’s also a gate to put in front of your service, and a registrar you can start with one command. All the conformance vectors are public under CC0, so you can test your own verifier without asking us.
 
-VERIFICATION IS LOCAL · IT NEVER PHONES HOME · CONFORMANCE IS CLAIMED AGAINST THE PUBLIC VECTOR SET, NOT GRANTED BY US
+Anyone who passes the public vectors can call their verifier conformant.
 
-/01 · Try it — 20 seconds, in this tab
+/01 Takes about 20 seconds
 
-## Verify an agent.Then try to forge one.
+## Check a passport,then try to forge one
 
-THE PICKER BELOW HOLDS THE PUBLISHED RECORD · 23 PASSPORTS · 14 REVOKED · 2 REGISTRARS · source: net/registry.json
+The list below has all 23 passports from the public record, issued by 2 registrars. 14 of them are revoked. Source: net/registry.json
 
-The actual AINRA verifier — the same code that passes every conformance vector — runs in your browser. It checks passports and, when one is present, the short-lived credential a running copy carries (the instance path). Pick a real passport, then tamper with it and watch it fail closed with a named reason. Nothing is uploaded; the root is never contacted.
+This is the real AINRA verifier, the same code that passes all our conformance vectors, and it runs in your browser. Pick a passport and check it. Then change something in it and check again, and you’ll see it refused with the reason. If the passport comes with the short-lived credential of a running copy, that is checked too (how running copies work). Nothing is uploaded, and the root is never contacted.
 
 ### The passport
 STAGING · TEST-ROOT
 
-Choose a live lineage
+Choose a passport
 
 Verify in my browser
-↺ Reset (undo forgery)
+↺ Undo the forgery
 
-Use your own bundle, or verify as a named service
+Use a passport of your own, or check as a named service
 
-### Or paste your own bundle
+### Paste your own bundle
 
-A conformance vector, a {anchors, presentation} pair, or a bare presentation (checked against the registrar selected above). It is read in this tab and nothing is sent anywhere.
+You can paste a conformance vector, an {anchors, presentation} pair, or just a presentation, which is then checked against the registrar you picked above. It stays in this tab.
 
 Bundle JSON
 
@@ -69,96 +69,94 @@ Back to the picker
 
 This verifier's audience
 
-A holder-bound instance credential (ADR-019) names the one service it may be presented to. Type
-that service's identifier here to verify as it; leave it blank and any such credential is refused —
-a verifier that has not said who it is cannot be the audience of anything.
+A running copy’s credential (ADR-019) names the one service it may be shown to. If you want to check as that service, type its identifier here. If you leave this blank, such a credential is refused, because the verifier can’t tell whether it was meant for you.
 
 ### The verdict
 RUNS ON YOUR MACHINE
 
-—
+…
 
-choose a passport, then press Verify
+Choose a passport and press the button.
 
-FIG. 01 — THE CHAIN, AS THIS CHECK WENTFROM THE VERIFIER ABOVE
+How this check wentFrom the verifier above
 
-STATUS LIST · bits 0–15 of the selected passport's registrar list
+Status list, bits 0–15 of the selected passport's registrar list
 
-source: net/registry.json · each box follows the checklist the verifier writes above; nothing here runs a check of its own
+Source: net/registry.json. The boxes only repeat what the verifier wrote above.
 
-Forge it — flip one field, then re-verify
+Forge it: change one thing and check again
 
-Escalate the tierrewrite the signed body → sig_invalid
-Break the signaturecorrupt one byte → sig_invalid
-Replay an old statusbackdate the revocation list → stale_status
-Forge the log proofbad inclusion proof → not_logged
+Raise the tierchanges the signed text → sig_invalid
+Break the signaturechanges one byte → sig_invalid
+Use an old statusan outdated revocation list → stale_status
+Forge the log proofa proof that doesn’t fit → not_logged
 
-This runs the verifier in your browser and needs JavaScript. A separate reference CLI, which runs with just node, is also downloadable — get it above. It is a simpler implementation, not this verifier.
+The verifier runs in your browser and needs JavaScript. You can also download the reference CLI, which needs only node. It’s a separate and simpler program.
 
-/02 · The authority model
+/02
 
-## Who stands behind it —declared, provable, honest.
+## Who stands behindan agent
 
-Every passport names its authority class. Delegation can only narrow, chains stay provable to their anchor at any depth — and even a fully autonomous agent gets a truthful class of its own. Select one:
+Every passport says what kind of authority the agent has. When authority is passed on, it can only get smaller, and you can always follow it back to where it started. Agents that act entirely on their own have a class too. Pick one to read about it.
 
 A1 HUMAN
 A2 ORGANIZATION
 A3 AGENT-DELEGATED
 A4 AUTONOMOUS
 
-A1 · HUMAN-DELEGATED
+A1 HUMAN-DELEGATED
 
-A verified person stands behind the agent — checked by the registrar, which keeps the evidence; the root and every verifier see only a digest, so accountability exists while the person stays private. A signed consent mandate sets scopes, time limits, and spend ceilings; the person can revoke it at any moment, everywhere at once.
+A real person stands behind the agent. The registrar checked who they are and keeps the evidence, while the root and everyone who checks the passport see only a digest of it, so the person stays private. They signed a mandate that says what the agent may do, for how long and how much it may spend. The mandate ends on its date or together with the passport. You can’t withdraw it by itself yet, because we haven’t built that.
 
-act_chain: [principal → agent:orchestrator@3 → agent:invoicing@4.2.1] // scopes may only narrow — provable to the anchor at any depth
+act_chain: [principal → agent:orchestrator@3 → agent:invoicing@4.2.1] // each step may only have less than the one before
 
-/03 · A universal standard for current players
+/03
 
-## Keep what you built.Gain everyone else.
+## Using it withwhat you have
 
-The standard belongs to no vendor. Every existing layer keeps its product and its customers — and plugs in where it already looks things up.
+You don’t have to replace anything. If your system already looks up keys or identities somewhere, that’s the place where AINRA plugs in.
 
-KEEP
-PLUG IN
-GAIN
+What stays
+What you add
+What you get
 
 ### Payment networks
 
-KEEPTheir agent programs, tokens, and checkout flows.
+What staysYour agent programs, tokens and checkout.
 
-PLUG INKey-directory lookups resolve through the root.
+What you addLook up agent keys through the root.
 
-GAINCross-network recognition and an instant, shared switch.
+What you getYou recognise agents from other networks, and a switch-off reaches all of you.
 
 ### Edge & bot defense
 
-KEEPSignature checks and traffic policy at the edge.
+What staysYour signature checks and traffic rules.
 
-PLUG INMirror the root directory behind existing checks.
+What you addKeep a copy of the root’s directory behind them.
 
-GAINOperator, tier, and live status behind every signature — a welcome lane for good agents.
+What you getFor every signature you know the operator, the tier and the current status, so you can let good agents through.
 
 ### Enterprise identity
 
-KEEPInternal agent directories, ownership, and audit.
+What staysYour internal list of agents, who owns them and your audits.
 
-PLUG INMint a passport the moment an agent crosses the boundary.
+What you addGet a passport for an agent before it leaves your company.
 
-GAINTrust that survives outside the walls, with the chain of authority intact.
+What you getOthers can check the agent too, and see who gave it its authority.
 
 ### Merchants, apps & APIs
 
-KEEPTheir whole stack, unchanged.
+What staysEverything you run today.
 
-PLUG INOne verify middleware plus a tier floor of your choosing.
+What you addOne piece of middleware, and the lowest tier you accept.
 
-GAINWelcome good agents and price risk by tier and authority class.
+What you getYou can let good agents in and set prices or limits by how well they were checked.
 
-/04 · Assurance tiers
+/04
 
-## Five levels. You set the floor.
+## The five levels
 
-The root grades how much verification stands behind a passport; every verifier picks its own floor. Existence at L0 is guaranteed by charter, and each level up earns more consequence.
+The level, or tier, tells you how thoroughly somebody checked the operator behind an agent. You choose the lowest one you accept. Under the charter anybody can have L0, and each step up opens more doors.
 
 L0 DECLARED
 L1 ANCHORED
@@ -166,15 +164,15 @@ L2 OPERATED
 L3 BACKED
 L4 REGULATED
 
-L3 · BACKED
+L3 BACKED
 
-KYB-verified operator + a checked principal proof + liability insurance attestation. The floor for consumer-scale payments and contract execution.
+The company behind the agent is verified (KYB), the person or company it acts for is checked, and there is proof of liability insurance. This is the lowest level for consumer payments and for signing contracts.
 
-## Prove yours.
+## Get a passport
 
-Get a passport for your own agent from the test registrar, then check it here, on your machine, against the registrar's public log.
+The Network page shows how your own agent gets one from the test registrar. Then you can come back and check it here.
 
-Network
+Go to Network
 
 ## Run it yourself
 
@@ -185,6 +183,6 @@ $ ainra issue ./reg --operator acme --lineage invoicing --version 1.0.0 --tier L
 $ ainra verify ./reg ainra:registrar-07:acme:invoicing@1.0.0
 VALID
 
-These commands are for the Rust ainra: in a checkout, cargo build --release -p ainra-cli-rs puts it at ./target/release/ainra. The zip above is the Node reference CLI, and its commands differ.
+These commands are for the Rust version of ainra. In a clone of the repository, cargo build --release -p ainra-cli-rs puts it at ./target/release/ainra. The zip above is the Node version, and its commands are different.
 
-The CLI lifecycle
+More about the CLI

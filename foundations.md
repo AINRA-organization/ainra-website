@@ -1,6 +1,6 @@
-<!-- Generated markdown mirror of foundations.html — do not edit; regenerate with `make site` (tools/site-mirrors.mjs). -->
-# AINRA — Foundations
+<!-- Generated markdown mirror of foundations.html, do not edit; regenerate with `make site` (tools/site-mirrors.mjs). -->
+# The AINRA charter
 
-Moved — AINRA
+Moved | AINRA
 
-This page moved into the docs — continue to docs.html#charter.
+This page is now part of the docs. Go to docs.html#charter.

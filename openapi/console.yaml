@@ -1,8 +1,8 @@
 openapi: 3.1.0
 info:
-  title: AINRA registrar console — operator write API
+  title: "AINRA registrar console: operator write API"
   version: 1
-  description: "The operator-facing write API behind the open console (GET /console). Every write requires Authorization: Bearer <operator token> and is rate-limited. This is the confirm-required write path an agent's request flows through with a human approval click. The root has no console and no write API — issuance lives in the registrar."
+  description: "The operator-facing write API behind the open console (GET /console). Every write requires Authorization: Bearer <operator token> and is rate-limited. This is the confirm-required write path an agent's request flows through with a human approval click. The root has no console and no write API, because only registrars issue passports."
 servers:
   -
     url: "http://127.0.0.1:4907"
