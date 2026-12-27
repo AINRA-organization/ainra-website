@@ -34,7 +34,7 @@ WORKS TODAY
 
 You check against a saved list that is up to 24 hours old. All the signatures are still checked, and after 24 hours the check refuses.
 
-- You can use today: the reference CLIIt’s a small command-line tool that needs only Node. It issues, checks and revokes passports with real signatures and keeps its own hash-chained log. Change somebody’s tier or rewrite a line in the log, and it tells you exactly why it refuses. Download v0.4.0 and try to break it.
+- You can use today: the reference CLIIt’s a small command-line tool that needs only Node. It issues, checks and revokes passports with real signatures and keeps its own hash-chained log. Change somebody’s tier or rewrite a line in the log, and it tells you exactly why it refuses. Download v0.4.1 and try to break it.
 
 - You can use today: the full codeWith the SDK (@ainra/sdk on npm, ainra on PyPI) you can check a passport in five lines. There’s also a gate to put in front of your service, and a registrar you can start with one command. All the conformance vectors are public under CC0, so you can test your own verifier without asking us.
 
@@ -106,7 +106,7 @@ A4 AUTONOMOUS
 
 A1 HUMAN-DELEGATED
 
-A real person stands behind the agent. The registrar checked who they are and keeps the evidence, while the root and everyone who checks the passport see only a digest of it, so the person stays private. They signed a mandate that says what the agent may do, for how long and how much it may spend. The mandate ends on its date or together with the passport. You can’t withdraw it by itself yet, because we haven’t built that.
+A real person stands behind the agent. The registrar checked who they are and keeps the evidence, while the root and everyone who checks the passport see only a digest of it, so the person stays private. The passport lists what the agent may do and says when it ends. It has no field for how much the agent may spend. A limit is one more word in that list, for example “pay:max-50-eur”, and the shop has to read it and hold the agent to it. The Standard has mandates for such limits. In a passport today a mandate is only an id and the id of the one above it, and you can’t withdraw it by itself yet, because we haven’t built that.
 
 act_chain: [principal → agent:orchestrator@3 → agent:invoicing@4.2.1] // each step may only have less than the one before
 

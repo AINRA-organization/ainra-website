@@ -123,12 +123,15 @@
     {
       "id": "INC-2026-008",
       "class": "LOW",
-      "surface": "compliance probe kit (kits/probe), in tagged releases since v0.4.0; the fix is on main and ships in the next release",
+      "surface": "compliance probe kit (kits/probe), in tagged releases from v0.4.0 to v0.7.0; a kit run from a checkout, in no published package; fixed in 0.8.0",
       "title": "D-096: probe reports named the probe's subject — its plain hash, and the name itself in check P1's detail",
       "opened": "2026-11-06",
       "disclosed": "2026-11-06",
       "fixed": "2026-11-06",
-      "released": null,
+      "released": {
+        "version": "0.8.0",
+        "date": "2026-11-07"
+      },
       "record": null
     },
     {
@@ -391,7 +394,10 @@
       "opened": "2026-12-26",
       "disclosed": "2026-12-27",
       "fixed": "2026-12-27",
-      "released": null,
+      "released": {
+        "version": "0.11.2",
+        "date": "2026-12-27"
+      },
       "record": {
         "file": "SECURITY.md",
         "heading": "Post-mortem: a gate's setting written as text switched a check off"
@@ -405,10 +411,27 @@
       "opened": "2026-12-26",
       "disclosed": "2026-12-27",
       "fixed": "2026-12-27",
-      "released": null,
+      "released": {
+        "version": "0.11.2",
+        "date": "2026-12-27"
+      },
       "record": {
         "file": "SECURITY.md",
         "heading": "Post-mortem: a check without a time said yes to a passport that had ended"
+      }
+    },
+    {
+      "id": "INC-2026-026",
+      "class": "HIGH",
+      "surface": "the Node reference CLI, the download on ainra.org, up to 0.4.0. The command ainra instance verify, in it since 19 August 2026, took any file in its folder for the agent's passport, the presenter's own among them, and checked no signature on it. So a switched-off agent, or somebody with keys made on the spot, got VALID by writing files; that takes no key of anybody else's. It also let in a credential whose end is no number and a proof whose time is none. ainra revoke by name and ainra migrate could take a passport from such a file, and ainra verify let one accredited registrar sign in another's name. The same source is in the tags from v0.4.0 to v0.11.2. Fixed in reference CLI 0.4.1. The packages on npm and PyPI and the command ainra on the release pages are not affected",
+      "title": "D-150: the reference CLI said VALID for a switched-off agent that wrote its own files",
+      "opened": "2026-12-26",
+      "disclosed": "2026-12-27",
+      "fixed": "2026-12-27",
+      "released": null,
+      "record": {
+        "file": "SECURITY.md",
+        "heading": "Post-mortem: the reference CLI said VALID for a switched-off agent"
       }
     }
   ],
