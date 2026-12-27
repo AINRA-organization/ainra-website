@@ -31,9 +31,9 @@ This is the whole specification. Read it here or download the canonical file.
 
 A small command-line tool with real signatures and a hash-chained log. It needs nothing but Node, and you can watch it catch a forged tier or a rewritten history. Download it.
 
-### REFERENCE IMPLEMENTATION PUBLIC, TWENTY-ONE SIGNED RELEASES
+### REFERENCE IMPLEMENTATION PUBLIC, TWENTY-THREE SIGNED RELEASES
 
-All of our code is public, from issuing and logging a passport to revoking and checking it. We’ve made twenty-one signed releases so far, and v0.11.1 is the current one. If you clone the repository on a fresh machine, every check in it passes there too.
+All of our code is public, from issuing and logging a passport to revoking and checking it. We’ve made twenty-three signed releases so far, and v0.11.2 is the current one. If you clone the repository on a fresh machine, every check in it passes there too.
 
 ### THE ROOT MADE BY ONE OPERATOR
 
