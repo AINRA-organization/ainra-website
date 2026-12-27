@@ -21,7 +21,7 @@ If something on this site is simulated, it says so next to it.
 
 Here is what we have built and what is still missing. If you find anything on this page that isn’t true, please tell us, because we treat that as a bug.
 
-Updated 2026-11-25. The numbers under this list come from the record published 2026-12-23 ( ago)
+Updated 2026-11-25. The numbers under this list come from the record published 2026-12-27 ( ago)
 
 ### STANDARD v5.1, PUBLIC ✓
 
