@@ -1,16 +1,14 @@
-# AINRA — website (static export)
+# The website of AINRA, finished pages
 
-The deployable static build of the AINRA site. **This repo is generated** from the source monorepo
-([JacobJandon/ainra](https://github.com/JacobJandon/ainra), `site/` + `tools/site.sh`) — do not hand-edit
-here; edit the source and re-export.
+This repository holds the finished pages of [ainra.org](https://ainra.org). A program makes them from the main repository,
+[AINRA-organization/ainra](https://github.com/AINRA-organization/ainra), in the folder `site/`. Nothing is changed here by hand, so
+please open issues and changes there.
 
-- **Live:** https://ainra.vercel.app
-- **Deploy:** connect this repo to Vercel with **no build step** (Framework preset: *Other*, Build Command: empty,
-  Output Directory: `.`). Every push auto-deploys.
-- Fully self-contained: no CDN, no external fonts (Pixelify Sans bundled, OFL), no trackers, zero telemetry.
+- Every push here puts the pages online. The host needs no build step.
+- The pages load no fonts, scripts or trackers from anybody else.
 
-## Re-export (from the monorepo)
+To make the pages again, run this in the main repository:
+
 ```sh
-# in the JacobJandon/ainra checkout:
-bash tools/export-site.sh    # rebuilds site/ and pushes it here
+bash tools/export-site.sh    # builds site/ and pushes it here
 ```
