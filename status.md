@@ -27,13 +27,13 @@ Updated 2026-11-25. The numbers under this list come from the record published 2
 
 This is the whole specification. Read it here or download the canonical file.
 
-### REFERENCE CLI v0.4.1, WORKING ✓
+### REFERENCE CLI v0.4.2, WORKING ✓
 
 A small command-line tool with real signatures and a hash-chained log. It needs nothing but Node, and you can watch it catch a forged tier or a rewritten history. Download it.
 
-### REFERENCE IMPLEMENTATION PUBLIC, TWENTY-THREE SIGNED RELEASES
+### REFERENCE IMPLEMENTATION PUBLIC, TWENTY-FIVE SIGNED RELEASES
 
-All of our code is public, from issuing and logging a passport to revoking and checking it. We’ve made twenty-three signed releases so far, and v0.11.2 is the current one. If you clone the repository on a fresh machine, every check in it passes there too.
+All of our code is public, from issuing and logging a passport to revoking and checking it. We’ve made twenty-five signed releases so far, and v0.11.3 is the current one. If you clone the repository on a fresh machine, every check in it passes there too.
 
 ### THE ROOT MADE BY ONE OPERATOR
 

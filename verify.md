@@ -34,7 +34,7 @@ WORKS TODAY
 
 You check against a saved list that is up to 24 hours old. All the signatures are still checked, and after 24 hours the check refuses.
 
-- You can use today: the reference CLIIt’s a small command-line tool that needs only Node. It issues, checks and revokes passports with real signatures and keeps its own hash-chained log. Change somebody’s tier or rewrite a line in the log, and it tells you exactly why it refuses. Download v0.4.1 and try to break it.
+- You can use today: the reference CLIIt’s a small command-line tool that needs only Node. It issues, checks and revokes passports with real signatures and keeps its own hash-chained log. Change somebody’s tier or rewrite a line in the log, and it tells you exactly why it refuses. Download v0.4.2 and try to break it.
 
 - You can use today: the full codeWith the SDK (@ainra/sdk on npm, ainra on PyPI) you can check a passport in five lines. There’s also a gate to put in front of your service, and a registrar you can start with one command. All the conformance vectors are public under CC0, so you can test your own verifier without asking us.
 
