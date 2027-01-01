@@ -21,7 +21,7 @@ If something on this site is simulated, it says so next to it.
 
 Here is what we have built and what is still missing. If you find anything on this page that isn’t true, please tell us, because we treat that as a bug.
 
-Updated 2026-11-25. The numbers under this list come from the record published 2026-12-27 ( ago)
+Updated 2027-01-01. The numbers under this list come from the record published 2026-12-27 ( ago)
 
 ### STANDARD v5.1, PUBLIC ✓
 
@@ -31,9 +31,9 @@ This is the whole specification. Read it here or download the canonical file.
 
 A small command-line tool with real signatures and a hash-chained log. It needs nothing but Node, and you can watch it catch a forged tier or a rewritten history. Download it.
 
-### REFERENCE IMPLEMENTATION PUBLIC, TWENTY-FIVE SIGNED RELEASES
+### REFERENCE IMPLEMENTATION PUBLIC, TWENTY-FIVE SIGNED TAGS
 
-All of our code is public, from issuing and logging a passport to revoking and checking it. We’ve made twenty-five signed releases so far, and v0.11.3 is the current one. If you clone the repository on a fresh machine, every check in it passes there too.
+The code is public, from issuing and logging a passport to revoking and checking it. We’ve made twenty-five versions so far, each with a signed tag, and v0.11.3 is the current one. Most of them also have signed files to download. Before a release, every check has to pass on a fresh clone.
 
 ### THE ROOT MADE BY ONE OPERATOR
 
@@ -41,7 +41,7 @@ We have made a root with two keys, one split among nine shares of which any five
 
 ### WITNESSES 0 OPERATORS TODAY
 
-The witnesses have no operators, so the guarantee they give is not in force today. A witness signs our log as well, and that is what would stop the root from showing you one history and somebody else another. We’ve built this part and we test it on every release: when we plant a forked log, a quorum of witnesses refuses it. But without real witnesses you have to trust us not to do that, because you can’t check it. You can be the first with one command, bash kits/witness/be-a-witness.sh. Tell us you’re interested.
+The witnesses have no operators, so the guarantee they give is not in force today. A witness signs a registrar’s log as well, and that is what would stop the registrar from showing you one history of its log and somebody else another. We’ve built this part and we test it on every release: when we plant a forked log, a quorum of witnesses refuses it. But without real witnesses you have to trust the registrar not to do that, because you can’t check it. You can be the first with one command, bash kits/witness/be-a-witness.sh. Tell us you’re interested.
 
 ### EXTERNAL VERIFIERS INVITED
 
@@ -95,7 +95,7 @@ Transparency
 
 ### What gets published
 
-The statutes, minutes, budgets, audits, fee schedules and ceremonies will all be public. The root keeps a record of facts. It doesn’t handle money or personal data, and it doesn’t judge anyone.
+The statutes, minutes, budgets, audits, fee schedules and ceremonies will all be public. The root keeps a record of facts. Its charter forbids it to handle payments, hold personal data or judge anyone.
 
 For now AINRA is a proposal for that neutral root, written as an open standard that anyone can run or fork. Mihail Georgiev founded it with Eric, the co-founder. You don’t have to take their word for any of this, because the code and the record are public.
 
@@ -131,7 +131,11 @@ The last three have to happen in the real world, and we won’t call them done b
 
 ## Who pays and who earns
 
-Companies buy passports for their agents from registrars. Registrars are independent companies that set their own prices and keep what they earn. They pay the root a flat accreditation fee, the same for every registrar, and at most 10 cents per agent per year. Grants help at the start, and checking a passport is always free. The root is non-profit, so its income runs the network and doesn’t go to owners. The registrars are the ones who earn. The fee can fall but never rise, because we want the root to be so cheap that replacing it would cost more than keeping it. As the network grows, the fee should come down towards what it costs to keep the records. We charge nothing yet, and the first fee schedule will be signed on the day the real root is founded.
+Companies buy passports for their agents from registrars, and the registrars keep what they earn. Checking a passport is always free.
+
+Registrars will be companies of their own that set their prices. There are two today, and both are ours, because this is a test network. We’re looking for the first one that isn’t. Each registrar will pay the root the same flat accreditation fee, and at most 10 cents per agent per year. That fee may fall but never rise, because we want the root to be so cheap that replacing it would cost more than keeping it. As the network grows, it should come down towards what it costs to keep the records.
+
+The root is going to be a non-profit, so its income will run the network and not go to owners. It isn’t registered yet, and until it is, you have only our word for that. We’ve applied for grants to cover the start and haven’t received one. We charge nothing yet, and the first fee schedule will be signed on the day the real root is founded.
 
 /05
 
@@ -140,7 +144,7 @@ Companies buy passports for their agents from registrars. Registrars are indepen
 - Now
 
 ### Let others check it
-We’re asking outside people to verify our work, against criteria we wrote down beforehand, and we’re filing the standard in the open with our code as its test suite. Three implementations already agree on all 1221 vectors on verdict and reason, and a fourth agrees on the canonical encoding. Anyone can clone the repository and run every check.
+We’re asking outside people to verify our work, against criteria we wrote down beforehand, and we’ve written a draft for the IETF. It’s in the repository, and we haven’t sent it yet. Three implementations already agree on all 1221 vectors on verdict and reason, and a fourth agrees on the canonical encoding. Anyone can clone the repository and run every check.
 
 - Next
 
@@ -164,7 +168,7 @@ What exists today
 
 ## For people under pressure
 
-Newsrooms, human-rights groups and activists are often the first to be impersonated or watched. With AINRA they can find out whose software they’re dealing with, and nobody learns that they checked.
+Newsrooms, human-rights groups and activists are often the first to be impersonated or watched. With AINRA they can find out whose software they’re dealing with, on their own machine.
 
 /01
 
@@ -174,9 +178,9 @@ You can check which organisation an agent names, and how well that was checked. 
 
 /02
 
-### Nobody sees the check
+### What others can see
 
-You check the signatures and the revocation on your own machine, from public files. Nothing is sent to us or to anyone else while you do it, so there’s no log of who checked whom.
+The check runs on your own machine and tells nobody. To stay up to date you fetch a list now and then. Whoever serves that list, and on this website that includes us, can see your address and which registrar’s list you fetched, though not which agent you looked at. If even that is dangerous for you, get the list over a network that hides your address.
 
 /03
 
@@ -215,16 +219,16 @@ Read the Standard first →
 
 ## Check what you download
 
-We sign every release. You can go further and rebuild the conformance corpus from the tagged source, and it comes out the same to the last byte. After that you don’t need to trust our signature.
+The files on our releases page are signed. You can go further and rebuild the conformance corpus from the tagged source, and it comes out the same to the last byte. For the corpus you then don’t need our signature. For the program you still do, because we can’t promise yet that your own build of it comes out the same.
 
 ### Signing key
 
 SHA256:V1ZbCNdPDEe5plpYq07dGCsoensF4Q+MPPQQkcj5pi4
 
-It’s an SSH Ed25519 key. The public half is in the repository (release/ainra-release.pub) and the private half is kept offline.
+It’s an SSH Ed25519 key. The public half is in the repository (release/ainra-release.pub), while the private half has never been in the repository or in our build service.
 
 ### How to verify
 
-Check the signature, then rebuild from source with make repro and compare the manifest. The rebuild needs no key at all.
+Check the signature, then rebuild the corpus with make repro and compare the manifest. The rebuild needs no key at all.
 
 Read the full guide, RELEASE-VERIFY.md →

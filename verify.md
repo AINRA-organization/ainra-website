@@ -7,7 +7,7 @@ For anyone who lets agents in
 
 When an agent comes to your service, you can check its passport on your own machine. It takes milliseconds, and it still works when our root is offline, because everything you need is a public file you already hold.
 
-We never find out that you checked. If you want a passport for an agent of your own, go to Network.
+The check itself tells nobody. If you want a passport for an agent of your own, go to Network.
 
 - 1. The agent asksIts request arrives signed, and the signature says which passport key made it.
 
@@ -54,6 +54,7 @@ STAGING · TEST-ROOT
 Choose a passport
 
 Verify in my browser
+Check with today’s clock
 ↺ Undo the forgery
 
 Use a passport of your own, or check as a named service
@@ -97,7 +98,7 @@ The verifier runs in your browser and needs JavaScript. You can also download th
 
 ## Who stands behindan agent
 
-Every passport says what kind of authority the agent has. When authority is passed on, it can only get smaller, and you can always follow it back to where it started. Agents that act entirely on their own have a class too. Pick one to read about it.
+Every passport says what kind of authority the agent has. When authority is passed on, it can only get smaller. Some registrars bind their chains, and there each party shows its own passport, so you can follow the authority back to where it started. Elsewhere you have the registrar’s word for it. Agents that act entirely on their own have a class too. Pick one to read about it.
 
 A1 HUMAN
 A2 ORGANIZATION
